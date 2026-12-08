@@ -1,10 +1,42 @@
 {
   "date": "2026-12-07",
-  "compiled": "2026-12-07T05:15:00-06:00",
+  "compiled": "2026-12-07T20:55:00-06:00",
   "window": "Dec. 6–7, 2026",
-  "summary": "Baldwin County sheriff’s deputies arrested a man early Monday on a first-degree elder financial exploitation charge, and Bay Minette police booked a man on a felon-in-possession-of-a-firearm charge, the jail roster shows. Seven non-immigration bookings were posted since early Sunday.",
+  "summary": "A criminal complaint accuses a 25-year-old man of damaging three of Foley’s license plate readers, FOX10 reported Monday, and the jail roster shows 23 non-immigration bookings dated Monday, Dec. 7. Earlier Monday, deputies arrested a man on an elder financial exploitation charge and Bay Minette police booked a man on a felon-with-a-firearm charge.",
   "commentary": null,
   "entries": [
+    {
+      "id": "brackin-plate-readers-dec7",
+      "date": "2026-12-07",
+      "place": "Foley",
+      "agency": "Baldwin County Sheriff",
+      "category": "property",
+      "severity": "other",
+      "cases": [
+        "Bkg #255917"
+      ],
+      "tags": [],
+      "title": "License-plate reader damage complaint: Wyatt James Brackin",
+      "body": [
+        "Wyatt James Brackin, 25, is accused of damaging three automatic license plate reader systems owned by the city of Foley, according to a criminal complaint filed in Baldwin County and reported Monday by FOX10 News. The complaint alleges the damage happened on separate dates in September, October and November.",
+        "According to FOX10, the complaint charges him with first-, second- and third-degree criminal mischief — intentionally damaging property, graded by the amount of damage — and second-degree criminal trespass. It alleges more than $2,500 in damage to a Flock Safety reader on Mills Road near Dailey Lane on or about Oct. 20, damage of $500 to $2,500 to another city Flock reader on or about Sept. 22, and damage of no more than $500 to a reader on West Laurel Avenue on or about Nov. 26. The complaint does not say how the systems were damaged or give a motive.",
+        "The jail roster shows sheriff’s deputies arrested him at 7:25 a.m. Friday, Dec. 4, on the same four charges, and that he was released the same day. WKRG News 5 also reported the case Monday."
+      ],
+      "sources": [
+        {
+          "label": "FOX10 News",
+          "url": "https://www.fox10tv.com/2026/12/07/fox10-investigates-man-accused-damaging-flock-other-license-plate-readers-foley/"
+        },
+        {
+          "label": "WKRG News 5",
+          "url": "https://www.wkrg.com/baldwin-county/fairhope-man-accused-of-damaging-flock-cameras/"
+        },
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        }
+      ]
+    },
     {
       "id": "marshall-elder-exploitation-dec7",
       "date": "2026-12-07",
@@ -56,6 +88,35 @@
         "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-305065-243134-218294-Mugshot-1.jpg",
         "booking": "Bkg #255954"
       }
+    },
+    {
+      "id": "arrests-dec7-other",
+      "date": "2026-12-07",
+      "place": "Baldwin County",
+      "agency": "Several agencies",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "Bkg #255956",
+        "Bkg #255957",
+        "Bkg #255958",
+        "Bkg #255961",
+        "Bkg #255965",
+        "Bkg #255966"
+      ],
+      "tags": [],
+      "title": "Other arrests Dec. 7: Rhaymand Elijah Shabbazz Blue, Ronal Cardona, Jonathan Wesley Jones, Sean Anthony Sears Sr, Anthony Shawn Bonifay, Dewey Lee Boyington",
+      "body": [
+        "Sheriff’s deputies arrested Rhaymand Elijah Shabbazz Blue, 20, at 3:05 a.m. Monday, Dec. 7, on charges of possessing a controlled substance, second-degree marijuana possession and possessing drug paraphernalia. Ronal Cardona, 20, arrested by Gulf Shores police at 4:53 p.m. Sunday, Dec. 6, was booked Monday on a charge of possessing stolen property.",
+        "Deputies arrested Jonathan Wesley Jones, 41, at 3:43 p.m. Monday on a drunk-driving charge, and Sean Anthony Sears Sr, 58, at 1:41 p.m. on a charge under the sex offender travel rules — a registered offender’s duty to report travel. Anthony Shawn Bonifay, 50, was arrested at 9 a.m. on charges of obstructing governmental operations, third-degree criminal trespass and endangering the welfare of a child. Dewey Lee Boyington, 30, was arrested at 12:15 a.m. on charges of obstructing governmental operations and resisting arrest.",
+        "Bonifay and Boyington had been released when the roster was read Monday evening; the others were in custody. Fourteen more people were booked Monday on warrants, court orders, contempt or federal holds; they appear in the bookings table."
+      ],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        }
+      ]
     },
     {
       "id": "arrests-dec6-other",
@@ -136,6 +197,195 @@
     ],
     "new": [
       {
+        "case": "Bkg #255981",
+        "defendant": "William Shawn Champion, 39",
+        "agency": "Not listed on roster",
+        "date": "2026-12-07",
+        "arrest": "Not listed on roster",
+        "charges": "Not listed on roster",
+        "released": false
+      },
+      {
+        "case": "Bkg #255980",
+        "defendant": "Wesley Michael Norris, 41",
+        "agency": "Not listed on roster",
+        "date": "2026-12-07",
+        "arrest": "Not listed on roster",
+        "charges": "Not listed on roster",
+        "released": false
+      },
+      {
+        "case": "Bkg #255979",
+        "defendant": "Michael Anthonie Pugh, 22",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 19:05",
+        "charges": "Contempt of court",
+        "released": false
+      },
+      {
+        "case": "Bkg #255978",
+        "defendant": "Jermahn Mekhi Farley, 22",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026",
+        "charges": "Contempt of court",
+        "released": false
+      },
+      {
+        "case": "Bkg #255977",
+        "defendant": "Lara Elysse Pierce, 35",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026",
+        "charges": "Contempt of court (three counts)",
+        "released": false
+      },
+      {
+        "case": "Bkg #255975",
+        "defendant": "Hugo Campos-Ramirez, 23",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 14:25",
+        "charges": "Federal inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #255974",
+        "defendant": "Gary Lamont Dotson, 25",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026",
+        "charges": "Federal inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #255972",
+        "defendant": "Bee Jay Dudley, 40",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 18:36",
+        "charges": "Federal inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #255970",
+        "defendant": "Brent Alan Nolan, 51",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 19:27",
+        "charges": "Federal inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #255969",
+        "defendant": "Aljermaine Keaundra Aaron, 21",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 19:57",
+        "charges": "Federal inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #255966",
+        "defendant": "Sean Anthony Sears Sr, 58",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 13:41",
+        "charges": "Adult sex offender travel violation",
+        "released": false
+      },
+      {
+        "case": "Bkg #255965",
+        "defendant": "Jonathan Wesley Jones, 41",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 15:43",
+        "charges": "Driving under the influence (alcohol)",
+        "released": false
+      },
+      {
+        "case": "Bkg #255964",
+        "defendant": "James Robert Hubbart, 53",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 13:17",
+        "charges": "Order of commitment",
+        "released": false
+      },
+      {
+        "case": "Bkg #255963",
+        "defendant": "Richard James Rich, 36",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 12:28",
+        "charges": "Probation revocation",
+        "released": false
+      },
+      {
+        "case": "Bkg #255962",
+        "defendant": "Christopher Oneal McNeal, 40",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026",
+        "charges": "Failure to appear (felony); failure to appear (traffic)",
+        "released": false
+      },
+      {
+        "case": "Bkg #255961",
+        "defendant": "Anthony Shawn Bonifay, 50",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 09:00",
+        "charges": "Obstructing governmental operations; criminal trespass, third degree; endangering the welfare of a child",
+        "released": true
+      },
+      {
+        "case": "Bkg #255960",
+        "defendant": "Jessica Savage Gambrell, 45",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026",
+        "charges": "Failure to appear, comply or pay (three counts)",
+        "released": false
+      },
+      {
+        "case": "Bkg #255959",
+        "defendant": "Charles Foster Love, 36",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 11:05",
+        "charges": "Failure to appear (traffic, two counts)",
+        "released": false
+      },
+      {
+        "case": "Bkg #255958",
+        "defendant": "Dewey Lee Boyington, 30",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 00:15",
+        "charges": "Obstructing governmental operations; resisting arrest",
+        "released": true
+      },
+      {
+        "case": "Bkg #255957",
+        "defendant": "Ronal Cardona, 20",
+        "agency": "Gulf Shores PD",
+        "date": "2026-12-07",
+        "arrest": "12/06/2026 16:53",
+        "charges": "Possessing stolen property",
+        "released": false
+      },
+      {
+        "case": "Bkg #255956",
+        "defendant": "Rhaymand Elijah Shabbazz Blue, 20",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 03:05",
+        "charges": "Possession of a controlled substance; marijuana possession, second degree; drug paraphernalia, first offense",
+        "released": false
+      },
+      {
         "case": "Bkg #255955",
         "defendant": "Brian Lee Marshall, 32",
         "agency": "Baldwin County Sheriff",
@@ -164,7 +414,7 @@
         "date": "2026-12-06",
         "arrest": "12/06/2026 05:40",
         "charges": "Driving under the influence (alcohol)",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #255952",
@@ -173,7 +423,7 @@
         "date": "2026-12-06",
         "arrest": "12/06/2026 14:00",
         "charges": "Harassment (family)",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-302474-223740-192560-Mugshot-1.jpg",
           "booking": "Bkg #255952"
@@ -327,7 +577,7 @@
         "date": "2026-12-04",
         "arrest": "12/04/2026",
         "charges": "Federal inmate",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #255915",
@@ -358,7 +608,7 @@
         "date": "2026-12-04",
         "arrest": "12/04/2026 19:47",
         "charges": "U.S. Marshals hold",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #255912",
@@ -367,7 +617,7 @@
         "date": "2026-12-04",
         "arrest": "12/04/2026 19:49",
         "charges": "Federal inmate",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #255911",
@@ -538,7 +788,7 @@
         "date": "2026-12-03",
         "arrest": "12/03/2026 14:25",
         "charges": "Criminal trespass, third degree",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-269419-253538-240701-Mugshot-1.jpg",
           "booking": "Bkg #255889"
@@ -551,7 +801,7 @@
         "date": "2026-12-03",
         "arrest": "12/03/2026 16:23",
         "charges": "Drug court sanction",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-289915-254898-245061-Mugshot-1.jpg",
           "booking": "Bkg #255888"
@@ -590,7 +840,7 @@
         "date": "2026-12-03",
         "arrest": "12/03/2026",
         "charges": "Drug court sanction",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-279674-240062-213381-Mugshot-1.jpg",
           "booking": "Bkg #255885"
@@ -1142,6 +1392,243 @@
     ],
     "new_list": [
       {
+        "case": "Bkg #255981",
+        "defendant": "William Shawn Champion, 39",
+        "agency": "Not listed on roster",
+        "date": "2026-12-07",
+        "arrest": "Not listed on roster",
+        "charges": "Not listed on roster",
+        "released": false
+      },
+      {
+        "case": "Bkg #255980",
+        "defendant": "Wesley Michael Norris, 41",
+        "agency": "Not listed on roster",
+        "date": "2026-12-07",
+        "arrest": "Not listed on roster",
+        "charges": "Not listed on roster",
+        "released": false
+      },
+      {
+        "case": "Bkg #255979",
+        "defendant": "Michael Anthonie Pugh, 22",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 19:05",
+        "charges": "Contempt of court",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-447626-254548-244210-Mugshot-1.jpg",
+          "booking": "Bkg #255979"
+        }
+      },
+      {
+        "case": "Bkg #255978",
+        "defendant": "Jermahn Mekhi Farley, 22",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026",
+        "charges": "Contempt of court",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-487697-255210-245853-Mugshot-1.jpg",
+          "booking": "Bkg #255978"
+        }
+      },
+      {
+        "case": "Bkg #255977",
+        "defendant": "Lara Elysse Pierce, 35",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026",
+        "charges": "Contempt of court (three counts)",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-576571-253103-239540-Mugshot-1.jpg",
+          "booking": "Bkg #255977"
+        }
+      },
+      {
+        "case": "Bkg #255975",
+        "defendant": "Hugo Campos-Ramirez, 23",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 14:25",
+        "charges": "Federal inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #255974",
+        "defendant": "Gary Lamont Dotson, 25",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026",
+        "charges": "Federal inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #255972",
+        "defendant": "Bee Jay Dudley, 40",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 18:36",
+        "charges": "Federal inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #255970",
+        "defendant": "Brent Alan Nolan, 51",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 19:27",
+        "charges": "Federal inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #255969",
+        "defendant": "Aljermaine Keaundra Aaron, 21",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 19:57",
+        "charges": "Federal inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #255966",
+        "defendant": "Sean Anthony Sears Sr, 58",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 13:41",
+        "charges": "Adult sex offender travel violation",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-95206-203409-172328-Mugshot-1.jpg",
+          "booking": "Bkg #255966"
+        }
+      },
+      {
+        "case": "Bkg #255965",
+        "defendant": "Jonathan Wesley Jones, 41",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 15:43",
+        "charges": "Driving under the influence (alcohol)",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-356773-252866-238919-Mugshot-1.jpg",
+          "booking": "Bkg #255965"
+        }
+      },
+      {
+        "case": "Bkg #255964",
+        "defendant": "James Robert Hubbart, 53",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 13:17",
+        "charges": "Order of commitment",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-46780-247652-226927-Mugshot-1.jpg",
+          "booking": "Bkg #255964"
+        }
+      },
+      {
+        "case": "Bkg #255963",
+        "defendant": "Richard James Rich, 36",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 12:28",
+        "charges": "Probation revocation",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-442477-237147-208791-Mugshot-1.jpg",
+          "booking": "Bkg #255963"
+        }
+      },
+      {
+        "case": "Bkg #255962",
+        "defendant": "Christopher Oneal McNeal, 40",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026",
+        "charges": "Failure to appear (felony); failure to appear (traffic)",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-568381-234220-204115-Mugshot-1.jpg",
+          "booking": "Bkg #255962"
+        }
+      },
+      {
+        "case": "Bkg #255961",
+        "defendant": "Anthony Shawn Bonifay, 50",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 09:00",
+        "charges": "Obstructing governmental operations; criminal trespass, third degree; endangering the welfare of a child",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-199859-233504-202044-Mugshot-1.jpg",
+          "booking": "Bkg #255961"
+        }
+      },
+      {
+        "case": "Bkg #255960",
+        "defendant": "Jessica Savage Gambrell, 45",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026",
+        "charges": "Failure to appear, comply or pay (three counts)",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-301452-249165-231056-Mugshot-1.jpg",
+          "booking": "Bkg #255960"
+        }
+      },
+      {
+        "case": "Bkg #255959",
+        "defendant": "Charles Foster Love, 36",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 11:05",
+        "charges": "Failure to appear (traffic, two counts)",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-297552-182873-151881-Mugshot-1.jpg",
+          "booking": "Bkg #255959"
+        }
+      },
+      {
+        "case": "Bkg #255958",
+        "defendant": "Dewey Lee Boyington, 30",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 00:15",
+        "charges": "Obstructing governmental operations; resisting arrest",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-355262-250847-235164-Mugshot-1.jpg",
+          "booking": "Bkg #255958"
+        }
+      },
+      {
+        "case": "Bkg #255957",
+        "defendant": "Ronal Cardona, 20",
+        "agency": "Gulf Shores PD",
+        "date": "2026-12-07",
+        "arrest": "12/06/2026 16:53",
+        "charges": "Possessing stolen property",
+        "released": false
+      },
+      {
+        "case": "Bkg #255956",
+        "defendant": "Rhaymand Elijah Shabbazz Blue, 20",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-07",
+        "arrest": "12/07/2026 03:05",
+        "charges": "Possession of a controlled substance; marijuana possession, second degree; drug paraphernalia, first offense",
+        "released": false
+      },
+      {
         "case": "Bkg #255955",
         "defendant": "Brian Lee Marshall, 32",
         "agency": "Baldwin County Sheriff",
@@ -1170,7 +1657,7 @@
         "date": "2026-12-06",
         "arrest": "12/06/2026 05:40",
         "charges": "Driving under the influence (alcohol)",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #255952",
@@ -1179,7 +1666,7 @@
         "date": "2026-12-06",
         "arrest": "12/06/2026 14:00",
         "charges": "Harassment (family)",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-302474-223740-192560-Mugshot-1.jpg",
           "booking": "Bkg #255952"
@@ -1274,13 +1761,31 @@
         "released": false
       }
     ],
-    "list_note": "Every booking at the Baldwin County jail with an admit date of Dec. 5–7, newest first, as booked by the arresting agency. Read at about 4:45 a.m. Monday, Dec. 7. Immigration detainers in the same days are not listed, and one record with no agency or charges shown is withheld pending review. The weekly count by agency (Nov. 30–Dec. 6) excludes 41 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
+    "list_note": "Every booking at the Baldwin County jail with an admit date of Dec. 5–7, newest first, as booked by the arresting agency. Read again at about 8:30 p.m. Monday, Dec. 7. Immigration detainers in the same days are not listed. Two Dec. 7 records showed no agency or charges and are listed as such. The weekly count by agency (Nov. 30–Dec. 6) excludes 41 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
   },
   "city_arrests": [
     {
       "agency": "Daphne Police",
       "window": "Nov. 13–Dec. 7",
       "rows": [
+        {
+          "name": "Alan Ryan Sawrey",
+          "when": "12/07 14:12",
+          "offense": "Public Intoxication",
+          "where": "1000 block of US Hwy 98 (Daphne City Jail)"
+        },
+        {
+          "name": "Alan Ryan Sawrey",
+          "when": "12/07 14:12",
+          "offense": "Alias Writ of Arrest",
+          "where": "1000 block of US Hwy 98 (Daphne City Jail)"
+        },
+        {
+          "name": "Jordyn Alexis McNew",
+          "when": "12/07 11:40",
+          "offense": "Alias Writ of Arrest",
+          "where": "1000 block of US Hwy 98 (Daphne City Jail)"
+        },
         {
           "name": "Ronald Keith Williams",
           "when": "12/06 20:31",
@@ -1726,6 +2231,12 @@
       "window": "Nov. 13–Dec. 7",
       "rows": [
         {
+          "name": "Brian Matthew Karadimos",
+          "when": "12/06 21:12",
+          "offense": "Tampering with Physical Evidence",
+          "where": "Greeno and Manley Rd"
+        },
+        {
           "name": "Aubrey Blake Singleton",
           "when": "12/06 12:30",
           "offense": "FTA (Fail to Display Insurance)",
@@ -2047,6 +2558,15 @@
     }
   ],
   "open_cases": [
+    {
+      "case": "Bkg #255917",
+      "defendant": "Wyatt James Brackin",
+      "level": "Booked; complaint filed (per FOX10)",
+      "charges": "Criminal mischief, first, second and third degree; criminal trespass, second degree. Released Dec. 4. Worth a paid court look-up.",
+      "next": "Not known",
+      "agency": "Baldwin County Sheriff",
+      "last_docket": "2026-12-07"
+    },
     {
       "case": "Bkg #255955",
       "defendant": "Brian Lee Marshall",
@@ -2629,31 +3149,31 @@
       "name": "BCSO jail roster",
       "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL",
       "status": "read",
-      "note": "Read in Claude in Chrome about 4:45 a.m. Monday, Dec. 7. Last 24 Hour Admits: 3. Last 7 Days Admits: 130, all seven pages read and de-duplicated by booking number (89 non-immigration, 41 immigration detainers counted, not listed). Nine non-immigration bookings not in the Dec. 6 edition: seven listed (#255946–#255955), two withheld pending review — #255956 (no agency or charges shown) and #255906 (Monroe County federal hold). Release status rechecked for every booking in the 7-day list. Charge changes on earlier bookings were not rechecked this run. The weekly count by agency (Nov. 30–Dec. 6) uses the Dec. 6 read for Nov. 30, which has partly dropped out of the 7-day list."
+      "note": "Read again in Claude in Chrome about 8:30 p.m. Monday, Dec. 7. Last 7 Days Admits: 154, all eight pages read and de-duplicated (109 non-immigration, 45 immigration detainers counted, not listed). Admits by date for Dec. 7: 25 records, 3 of them immigration detainers; two more Dec. 7 bookings (#255956, #255957) appear in the 7-day list but not the date search. The Last 24 Hour Admits button returned 0 at this read, which contradicts the date search. #255954 (Parker) is missing from the 7-day list but a name search shows him confined. #255956, withheld this morning with no agency or charges, now shows charges and is listed. Release status rechecked for the 7-day list. Morning read (4:45 a.m.): Last 24 Hour Admits 3, Last 7 Days 130."
     },
     {
       "name": "Daphne PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=DaphnePDAL",
       "status": "read",
-      "note": "Dec. 5–7 searched: 2 rows, 1 new (Dec. 6 public intoxication). Nothing posted for Dec. 7 at the time of reading."
+      "note": "Dec. 6–7 searched at about 8:35 p.m.: 4 rows, 3 new (Dec. 7: one public intoxication, two alias writs)."
     },
     {
       "name": "Fairhope PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=FairhopePDAL",
       "status": "read",
-      "note": "Dec. 4–7 searched: 7 rows, 3 new (Dec. 6: one DUI, one failure to appear, one hold for the sheriff matching roster #255946). Nothing posted for Dec. 7 at the time of reading."
+      "note": "Dec. 6–7 searched at about 8:35 p.m.: 4 rows, 1 new (Dec. 6: tampering with physical evidence). Nothing posted for Dec. 7."
     },
     {
       "name": "BCSO Facebook",
       "url": "https://www.facebook.com/SheriffOfBaldwin",
       "status": "read",
-      "note": "Read in Claude in Chrome; newest release still the Dec. 4 release. No new releases."
+      "note": "Read in Claude in Chrome Monday evening; newest post Dec. 7 (a community talk); newest release still Dec. 4. No new releases."
     },
     {
       "name": "Baldwin County DA Facebook",
       "url": "https://www.facebook.com/baldwincountydaoffice",
       "status": "read",
-      "note": "Read; newest post still Nov. 13. No verdicts or sentences."
+      "note": "Read Monday evening; newest post still Nov. 13. No verdicts or sentences."
     },
     {
       "name": "Daphne PD Facebook",
@@ -2665,31 +3185,31 @@
       "name": "U.S. Attorney, S.D. Alabama",
       "url": "https://www.justice.gov/usao-sdal/pr",
       "status": "read",
-      "note": "Index read; newest release still Dec. 2 (Loxley methamphetamine sentencing). No new Baldwin releases."
+      "note": "Index read Monday evening; newest release still Dec. 2 (Loxley methamphetamine sentencing). No new Baldwin releases."
     },
     {
       "name": "ALEA press releases",
       "url": "https://www.alea.gov/press-releases",
       "status": "read",
-      "note": "Newest release still Dec. 1 (statewide holiday traffic deaths). Nothing in Baldwin."
+      "note": "Read Monday evening; newest release still Dec. 1 (statewide holiday traffic deaths). Nothing in Baldwin."
     },
     {
       "name": "Alabama Attorney General",
       "url": "https://www.alabamaag.gov/news/",
-      "status": "read",
-      "note": "Newest release still Dec. 3. No Baldwin prosecutions."
+      "status": "not reached",
+      "note": "Not re-read on the evening run; the morning read found the newest release still Dec. 3, with no Baldwin prosecutions."
     },
     {
       "name": "FOX10 Baldwin County",
       "url": "https://www.fox10tv.com/news/baldwin-county/",
       "status": "read",
-      "note": "Index read: newest item Dec. 6 (a charity walk cancellation); Dec. 4 storm coverage. No new crime items."
+      "note": "Index read Monday evening: one new crime item (Dec. 7, license plate reader damage complaint, Foley); Silverhill tornado cleanup."
     },
     {
       "name": "WKRG Baldwin County",
       "url": "https://www.wkrg.com/baldwin-county/",
       "status": "read",
-      "note": "Index read: Silverhill tornado cleanup (Dec. 6); no new Baldwin crime items."
+      "note": "Index read Monday evening: one new Baldwin crime item (Dec. 7, the same license plate reader case)."
     },
     {
       "name": "NBC 15 / WPMI",
