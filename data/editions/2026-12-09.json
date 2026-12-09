@@ -1,8 +1,8 @@
 {
   "date": "2026-12-09",
-  "compiled": "2026-12-09T05:30:00-06:00",
+  "compiled": "2026-12-09T17:35:00-06:00",
   "window": "Dec. 8–9, 2026",
-  "summary": "Daphne police say a Pensacola man arrested in Kansas is charged in an Aug. 28 attempted armed robbery of a Daphne bank, and the sheriff’s office has reopened a 1987 Bay Minette killing. The jail roster shows 19 non-immigration bookings dated Tuesday, Dec. 8, and one so far dated Wednesday, Dec. 9.",
+  "summary": "Daphne police say a Pensacola man arrested in Kansas is charged in an Aug. 28 attempted armed robbery of a Daphne bank, and the sheriff’s office has reopened a 1987 Bay Minette killing. The jail roster shows 19 non-immigration bookings dated Tuesday, Dec. 8, and one so far dated Wednesday, Dec. 9. The evening update could not re-read the jail roster or the city arrest logs, so booking counts are as of the morning read.",
   "commentary": null,
   "entries": [
     {
@@ -179,7 +179,7 @@
       "title": "Fatal crash: U.S. 31 at Trawick Road, Stapleton",
       "body": [
         "One person was killed and another was airlifted to USA Health University Hospital after a two-vehicle crash Tuesday morning, Dec. 8, on U.S. 31 at Trawick Road in Stapleton, in front of the Stapleton Volunteer Fire Department, WKRG News 5 reported. State troopers are investigating, according to WKRG; the sheriff’s office said the roads were closed for several hours and later reopened.",
-        "No one had been identified and no charges had been announced by early Wednesday."
+        "FOX10 News reported Wednesday, citing authorities, that a two-vehicle crash at about 7:48 a.m. Tuesday in Baldwin County killed a Stapleton woman and injured a Loxley man. The victim had not been named in the coverage read Wednesday evening, and no charges had been announced."
       ],
       "sources": [
         {
@@ -189,6 +189,10 @@
         {
           "label": "BCSO Facebook",
           "url": "https://www.facebook.com/SheriffOfBaldwin"
+        },
+        {
+          "label": "FOX10 News",
+          "url": "https://www.fox10tv.com/2026/12/09/stapleton-woman-dies-loxley-man-injured-after-baldwin-county-crash/"
         }
       ]
     },
@@ -3356,74 +3360,74 @@
     {
       "name": "BCSO jail roster",
       "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL",
-      "status": "read",
-      "note": "Read in Claude in Chrome about 4:50 a.m. Wednesday, Dec. 9. Last 7 Days Admits: 151, all eight pages read and de-duplicated (108 non-immigration listed for Dec. 2–9, 42 immigration detainers counted, not listed, one Monroe County federal hold not listed). Last 24 Hour Admits: 1 (Dec. 9). Dec. 8: 19 non-immigration admits, 18 of them after Tuesday’s read. Dec. 1 rows carried from Tuesday’s read."
+      "status": "not reached",
+      "note": "Evening, Dec. 9: not reached; Claude in Chrome was not connected for the evening run. Morning read: Read in Claude in Chrome about 4:50 a.m. Wednesday, Dec. 9. Last 7 Days Admits: 151, all eight pages read and de-duplicated (108 non-immigration listed for Dec. 2–9, 42 immigration detainers counted, not listed, one Monroe County federal hold not listed). Last 24 Hour Admits: 1 (Dec. 9). Dec. 8: 19 non-immigration admits, 18 of them after Tuesday’s read. Dec. 1 rows carried from Tuesday’s read."
     },
     {
       "name": "Daphne PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=DaphnePDAL",
-      "status": "read",
-      "note": "Dec. 6–9 searched at about 5 a.m. Wednesday: 10 rows, 4 new (Dec. 8: three alias writs and one fugitive arrest). Nothing posted for Dec. 9."
+      "status": "not reached",
+      "note": "Evening, Dec. 9: not reached; Claude in Chrome was not connected for the evening run. Morning read: Dec. 6–9 searched at about 5 a.m. Wednesday: 10 rows, 4 new (Dec. 8: three alias writs and one fugitive arrest). Nothing posted for Dec. 9."
     },
     {
       "name": "Fairhope PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=FairhopePDAL",
-      "status": "read",
-      "note": "Dec. 6–9 searched at about 5 a.m. Wednesday: 6 rows, 2 new (Dec. 8: second-degree criminal mischief; failure to appear, expired tag). Nothing posted for Dec. 9."
+      "status": "not reached",
+      "note": "Evening, Dec. 9: not reached; Claude in Chrome was not connected for the evening run. Morning read: Dec. 6–9 searched at about 5 a.m. Wednesday: 6 rows, 2 new (Dec. 8: second-degree criminal mischief; failure to appear, expired tag). Nothing posted for Dec. 9."
     },
     {
       "name": "BCSO Facebook",
       "url": "https://www.facebook.com/SheriffOfBaldwin",
-      "status": "read",
-      "note": "Read early Wednesday: two Dec. 8 releases (cold case appeal; Stapleton crash road closure)."
+      "status": "not reached",
+      "note": "Evening, Dec. 9: not reached; Claude in Chrome was not connected for the evening run. Morning read: Read early Wednesday: two Dec. 8 releases (cold case appeal; Stapleton crash road closure)."
     },
     {
       "name": "Baldwin County DA Facebook",
       "url": "https://www.facebook.com/baldwincountydaoffice",
-      "status": "read",
-      "note": "Read early Wednesday; no new posts. No verdicts or sentences."
+      "status": "not reached",
+      "note": "Evening, Dec. 9: not reached; Claude in Chrome was not connected for the evening run. Morning read: Read early Wednesday; no new posts. No verdicts or sentences."
     },
     {
       "name": "Daphne PD Facebook",
       "url": "https://www.facebook.com/DaphnePoliceDept",
       "status": "not reached",
-      "note": "Not read this run."
+      "note": "Evening, Dec. 9: not reached; Claude in Chrome was not connected for the evening run."
     },
     {
       "name": "U.S. Attorney, S.D. Alabama",
       "url": "https://www.justice.gov/usao-sdal/pr",
-      "status": "read",
-      "note": "Index read early Wednesday; newest release still Dec. 2. No release yet on the Dec. 7 Coon plea."
+      "status": "not reached",
+      "note": "Evening, Dec. 9: not reached; Claude in Chrome was not connected for the evening run. Morning read: Index read early Wednesday; newest release still Dec. 2. No release yet on the Dec. 7 Coon plea."
     },
     {
       "name": "ALEA press releases",
       "url": "https://www.alea.gov/press-releases",
-      "status": "read",
-      "note": "Read early Wednesday; newest release Dec. 8 (work-zone speed cameras, statewide). Nothing on the Stapleton crash."
+      "status": "not reached",
+      "note": "Evening, Dec. 9: not reached; Claude in Chrome was not connected for the evening run. Morning read: Read early Wednesday; newest release Dec. 8 (work-zone speed cameras, statewide). Nothing on the Stapleton crash."
     },
     {
       "name": "Alabama Attorney General",
       "url": "https://www.alabamaag.gov/news/",
       "status": "not reached",
-      "note": "Not read this run."
+      "note": "Evening, Dec. 9: not reached; Claude in Chrome was not connected for the evening run."
     },
     {
       "name": "FOX10 Baldwin County",
       "url": "https://www.fox10tv.com/news/baldwin-county/",
       "status": "read",
-      "note": "Index read early Wednesday: four new crime items (Dec. 8 Daphne bank robbery arrest, two stories; Dec. 8 cold case; Dec. 9 license plate reader follow-up)."
+      "note": "Evening, Dec. 9: index read from the cloud (first part of the page only); article pages could not be opened. One new crime item used (Dec. 9 Stapleton crash follow-up); a Dec. 8 federal plea item could not be opened and is left for the next run. Morning read: Index read early Wednesday: four new crime items (Dec. 8 Daphne bank robbery arrest, two stories; Dec. 8 cold case; Dec. 9 license plate reader follow-up)."
     },
     {
       "name": "WKRG Baldwin County",
       "url": "https://www.wkrg.com/baldwin-county/",
-      "status": "read",
-      "note": "Index read early Wednesday: three new items used (Dec. 8 fatal crash, Fairhope gunshot report, cold case)."
+      "status": "not reached",
+      "note": "Evening, Dec. 9: not reached; Claude in Chrome was not connected for the evening run. Morning read: Index read early Wednesday: three new items used (Dec. 8 fatal crash, Fairhope gunshot report, cold case)."
     },
     {
       "name": "NBC 15 / WPMI",
       "url": "https://mynbc15.com/",
       "status": "not reached",
-      "note": "Not searched this run."
+      "note": "Evening, Dec. 9: searched from the cloud; nothing new for Dec. 8–9."
     },
     {
       "name": "Alacourt free docket, Baldwin",
