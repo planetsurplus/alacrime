@@ -1,10 +1,31 @@
 {
   "date": "2026-12-10",
-  "compiled": "2026-12-10T05:20:00-06:00",
+  "compiled": "2026-12-10T17:45:00-06:00",
   "window": "Dec. 9–10, 2026",
-  "summary": "Sheriff’s deputies booked a 29-year-old man on a drug trafficking charge Wednesday, and Orange Beach police arrested a 20-year-old on drunk-driving, minor-in-possession and probation charges. The jail roster shows 19 non-immigration bookings dated Wednesday, Dec. 9, and none yet dated Thursday.",
+  "summary": "Daphne police arrested a 39-year-old Daphne man on two counts of sexual abuse of a child under 12, FOX10 News reported Thursday. Earlier, sheriff’s deputies booked a 29-year-old man on a drug trafficking charge Wednesday, and Orange Beach police arrested a 20-year-old on drunk-driving, minor-in-possession and probation charges. The jail roster could not be re-read this evening; its counts are from the morning read.",
   "commentary": null,
   "entries": [
+    {
+      "id": "cook-child-sex-abuse-daphne-dec10",
+      "date": "2026-12-10",
+      "place": "Daphne",
+      "agency": "Daphne Police",
+      "category": "violent",
+      "severity": "other",
+      "cases": [],
+      "tags": [],
+      "title": "Child sex abuse arrest, Daphne: Cleveland Cook",
+      "body": [
+        "Daphne police arrested Cleveland Cook, 39, of Daphne, on two counts of sexual abuse of a child under 12, FOX10 News reported Thursday, Dec. 10, citing the Daphne Police Department. Police said detectives began investigating on Nov. 30 and that the alleged abuse is believed to have happened in Daphne over the preceding three months. The report does not give the date of the arrest.",
+        "Sexual abuse of a child under 12 is a charge of sexual contact with a child younger than 12. Police said Cook was booked and transferred to the Baldwin County jail."
+      ],
+      "sources": [
+        {
+          "label": "FOX10 News, Dec. 10",
+          "url": "https://www.fox10tv.com/2026/12/10/baldwin-county-man-arrested-2-counts-sexual-abuse-child/"
+        }
+      ]
+    },
     {
       "id": "clark-drug-trafficking-dec9",
       "date": "2026-12-09",
@@ -1620,7 +1641,7 @@
         }
       }
     ],
-    "list_note": "Every booking at the Baldwin County jail with an admit date of Dec. 8–10, newest first, as booked by the arresting agency. Read at about 4:45 a.m. Thursday, Dec. 10; no Dec. 10 admits were listed at that time. Immigration detainers in the same days are not listed. The weekly count by agency (Nov. 30–Dec. 6) excludes 41 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
+    "list_note": "Every booking at the Baldwin County jail with an admit date of Dec. 8–10, newest first, as booked by the arresting agency. Read at about 4:45 a.m. Thursday, Dec. 10; no Dec. 10 admits were listed at that time. Immigration detainers in the same days are not listed. The weekly count by agency (Nov. 30–Dec. 6) excludes 41 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here. The roster could not be re-read Thursday evening, so Dec. 10 admits and release changes since the morning read are not shown."
   },
   "city_arrests": [
     {
@@ -3124,32 +3145,32 @@
     {
       "name": "BCSO jail roster",
       "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL",
-      "status": "read",
-      "note": "Read in Claude in Chrome about 4:45 a.m. Thursday, Dec. 10. Last 24 Hour Admits showed 0 (“No admissions in the last 24 hours”), which disagrees with the 7-day list; the 7-day list is used. Last 7 Days Admits: 158, all eight pages read and de-duplicated (49 immigration detainers counted, not listed; one Monroe County federal hold not listed). Dec. 9: 19 non-immigration admits (18 new since Wednesday’s read), 12 immigration detainers. No Dec. 10 admits listed. Three bookings shown in custody Wednesday are now marked released (Bkg #255994, #255996, #255997)."
+      "status": "not reached",
+      "note": "Evening, about 5:40 p.m.: not reached — the browser (Claude in Chrome) was not connected for the evening run. Morning read: Read in Claude in Chrome about 4:45 a.m. Thursday, Dec. 10. Last 24 Hour Admits showed 0 (“No admissions in the last 24 hours”), which disagrees with the 7-day list; the 7-day list is used. Last 7 Days Admits: 158, all eight pages read and de-duplicated (49 immigration detainers counted, not listed; one Monroe County federal hold not listed). Dec. 9: 19 non-immigration admits (18 new since Wednesday’s read), 12 immigration detainers. No Dec. 10 admits listed. Three bookings shown in custody Wednesday are now marked released (Bkg #255994, #255996, #255997)."
     },
     {
       "name": "Daphne PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=DaphnePDAL",
-      "status": "read",
-      "note": "Dec. 7–10 searched at about 4:50 a.m. Thursday: 11 rows, 2 new (Dec. 9: one alias writ; one DUI). Nothing posted for Dec. 10."
+      "status": "not reached",
+      "note": "Evening, about 5:40 p.m.: not reached — the browser (Claude in Chrome) was not connected for the evening run. Morning read: Dec. 7–10 searched at about 4:50 a.m. Thursday: 11 rows, 2 new (Dec. 9: one alias writ; one DUI). Nothing posted for Dec. 10."
     },
     {
       "name": "Fairhope PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=FairhopePDAL",
-      "status": "read",
-      "note": "Dec. 7–10 searched at about 4:50 a.m. Thursday: 4 rows, 2 new (Dec. 9: two failure-to-appear arrests). Nothing posted for Dec. 10."
+      "status": "not reached",
+      "note": "Evening, about 5:40 p.m.: not reached — the browser (Claude in Chrome) was not connected for the evening run. Morning read: Dec. 7–10 searched at about 4:50 a.m. Thursday: 4 rows, 2 new (Dec. 9: two failure-to-appear arrests). Nothing posted for Dec. 10."
     },
     {
       "name": "BCSO Facebook",
       "url": "https://www.facebook.com/SheriffOfBaldwin",
-      "status": "read",
-      "note": "Read early Thursday: no posts since the two Dec. 8 releases."
+      "status": "not reached",
+      "note": "Evening, about 5:40 p.m.: not reached — the browser (Claude in Chrome) was not connected for the evening run. Morning read: Read early Thursday: no posts since the two Dec. 8 releases."
     },
     {
       "name": "Baldwin County DA Facebook",
       "url": "https://www.facebook.com/baldwincountydaoffice",
-      "status": "read",
-      "note": "Read early Thursday; newest post Nov. 13 (job listing). No verdicts or sentences."
+      "status": "not reached",
+      "note": "Evening, about 5:40 p.m.: not reached — the browser (Claude in Chrome) was not connected for the evening run. Morning read: Read early Thursday; newest post Nov. 13 (job listing). No verdicts or sentences."
     },
     {
       "name": "Daphne PD Facebook",
@@ -3160,32 +3181,32 @@
     {
       "name": "U.S. Attorney, S.D. Alabama",
       "url": "https://www.justice.gov/usao-sdal/pr",
-      "status": "read",
-      "note": "Index read early Thursday; newest release still Dec. 2. No release yet on the Dec. 7 Coon plea."
+      "status": "not reached",
+      "note": "Evening, about 5:40 p.m.: not reached — the browser (Claude in Chrome) was not connected for the evening run. Morning read: Index read early Thursday; newest release still Dec. 2. No release yet on the Dec. 7 Coon plea."
     },
     {
       "name": "ALEA press releases",
       "url": "https://www.alea.gov/press-releases",
-      "status": "read",
-      "note": "Read early Thursday; newest release Dec. 8 (work-zone speed cameras, statewide). Nothing new for Baldwin."
+      "status": "not reached",
+      "note": "Evening, about 5:40 p.m.: not reached — the browser (Claude in Chrome) was not connected for the evening run. Morning read: Read early Thursday; newest release Dec. 8 (work-zone speed cameras, statewide). Nothing new for Baldwin."
     },
     {
       "name": "Alabama Attorney General",
       "url": "https://www.alabamaag.gov/news/",
-      "status": "read",
-      "note": "Read early Thursday; newest release Dec. 3 (Montgomery fraud arrest). Nothing for Baldwin."
+      "status": "not reached",
+      "note": "Evening, about 5:40 p.m.: not reached — the browser (Claude in Chrome) was not connected for the evening run. Morning read: Read early Thursday; newest release Dec. 3 (Montgomery fraud arrest). Nothing for Baldwin."
     },
     {
       "name": "FOX10 Baldwin County",
       "url": "https://www.fox10tv.com/news/baldwin-county/",
       "status": "read",
-      "note": "Index read early Thursday: no new Baldwin crime items since the Dec. 9 Stapleton crash and license-plate-reader follow-ups (both used on Wednesday)."
+      "note": "Evening, about 5:40 p.m.: read through web search and the article page (index not read in the browser); one new Baldwin item, the Dec. 10 Daphne child sexual abuse arrest (used). Morning: Index read early Thursday: no new Baldwin crime items since the Dec. 9 Stapleton crash and license-plate-reader follow-ups (both used on Wednesday)."
     },
     {
       "name": "WKRG Baldwin County",
       "url": "https://www.wkrg.com/baldwin-county/",
-      "status": "read",
-      "note": "Index read early Thursday: one new item, a Dec. 9 multi-car crash on I-65 near mile marker 41 with no injuries reported (not a crime; not used)."
+      "status": "not reached",
+      "note": "Evening, about 5:40 p.m.: not reached — the browser (Claude in Chrome) was not connected for the evening run. Morning read: Index read early Thursday: one new item, a Dec. 9 multi-car crash on I-65 near mile marker 41 with no injuries reported (not a crime; not used)."
     },
     {
       "name": "NBC 15 / WPMI",
