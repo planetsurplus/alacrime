@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
-  "compiled": "2026-12-13T05:25:00-06:00",
+  "compiled": "2026-12-13T22:07:08-06:00",
   "window": "Dec. 11–13, 2026",
-  "summary": "Sheriff’s deputies arrested a 34-year-old man on second- and third-degree domestic violence charges, and four people were booked on DUI charges from Friday to early Sunday, the jail roster shows. Fifteen people were booked into the county jail Saturday and early Sunday, not counting immigration detainers.",
+  "summary": "Sheriff’s deputies arrested a 34-year-old man on second- and third-degree domestic violence charges, and four people were booked on DUI charges from Friday to early Sunday, the jail roster shows. Eighteen people were booked into the county jail Saturday and Sunday, not counting immigration detainers and four Sunday records with no agency or charges listed.",
   "commentary": null,
   "entries": [
     {
@@ -22,7 +22,7 @@
       "title": "Domestic violence arrest: Cordaria Juwan Gray",
       "body": [
         "Cordaria Juwan Gray, 34, was arrested by Baldwin County sheriff’s deputies at 4:30 p.m. Friday, Dec. 11, and booked into the county jail Saturday, Dec. 12, according to the jail roster.",
-        "He was booked on charges of domestic violence in the second degree and in the third degree — assault or related offences against a family or household member. The roster does not describe the incident. He was in custody when the roster was read early Sunday."
+        "He was booked on charges of domestic violence in the second degree and in the third degree — assault or related offences against a family or household member. The roster does not describe the incident. He was still in custody when the roster was re-read Sunday evening."
       ],
       "sources": [
         {
@@ -52,8 +52,8 @@
       "title": "DUI arrests Dec. 11–13: Patrick Evan Oneal-Applegate, Brandon Antone Brill, Marlin Termaine Jackson, Sammy Lee Curtis",
       "body": [
         "State troopers arrested Patrick Evan Oneal-Applegate, 28, at 2:07 p.m. Friday, Dec. 11, on charges of driving under the influence of a controlled substance, possessing a controlled substance, second-degree marijuana possession and possessing drug paraphernalia, according to the jail roster. He was booked Saturday and released the same day.",
-        "Troopers arrested Brandon Antone Brill, 36, at 4:50 p.m. Saturday, Dec. 12, on a charge of driving under the influence of alcohol; he was released Saturday. The Alabama Department of Public Safety arrested Marlin Termaine Jackson, 53, at 6:40 p.m. Saturday on the same charge.",
-        "Sheriff’s deputies arrested Sammy Lee Curtis, 37, at 12:30 a.m. Sunday, Dec. 13, on a charge of driving under the influence of alcohol.",
+        "Troopers arrested Brandon Antone Brill, 36, at 4:50 p.m. Saturday, Dec. 12, on a charge of driving under the influence of alcohol; he was released Saturday. The Alabama Department of Public Safety arrested Marlin Termaine Jackson, 53, at 6:40 p.m. Saturday on the same charge; he had been released by Sunday evening.",
+        "Sheriff’s deputies arrested Sammy Lee Curtis, 37, at 12:30 a.m. Sunday, Dec. 13, on a charge of driving under the influence of alcohol. He had been released by Sunday evening.",
         "Daphne police logged three more DUI arrests Saturday night; they appear in the Daphne arrests table."
       ],
       "sources": [
@@ -79,7 +79,7 @@
       "tags": [],
       "title": "Other arrests Dec. 11–13: Jacob Allen Cain, Kristine Marie Hosmer, Phillip Lebarron Watkins, Jamerious Mondez Anderson",
       "body": [
-        "Sheriff’s deputies arrested Jacob Allen Cain, 54, at 9:53 a.m. Saturday, Dec. 12, on a charge of harassment listed as family — harassment of a family or household member — according to the jail roster.",
+        "Sheriff’s deputies arrested Jacob Allen Cain, 54, at 9:53 a.m. Saturday, Dec. 12, on a charge of harassment listed as family — harassment of a family or household member — according to the jail roster. He had been released by Sunday evening.",
         "Deputies arrested Kristine Marie Hosmer, 39, at 3:38 p.m. Saturday on a methamphetamine possession charge, and Phillip Lebarron Watkins, 41, at 3:48 p.m. Friday, Dec. 11, on a drug paraphernalia charge; Watkins was booked Saturday. Both had been released by early Sunday.",
         "Bay Minette police arrested Jamerious Mondez Anderson, 28, at 1:20 a.m. Sunday, Dec. 13, on a second-degree marijuana possession charge and four failure-to-appear warrants.",
         "Three more people were booked Saturday on failure-to-appear warrants; they appear in the bookings table."
@@ -122,6 +122,31 @@
       }
     },
     {
+      "id": "arrests-dec13-evening",
+      "date": "2026-12-13",
+      "place": "Baldwin County",
+      "agency": "Baldwin County Sheriff",
+      "category": "drug",
+      "severity": "other",
+      "cases": [
+        "Bkg #256118",
+        "Bkg #256119"
+      ],
+      "tags": [],
+      "title": "Later Dec. 13 bookings: Sonja Jeanne Bragg, Bradley Rashawn Dubose",
+      "body": [
+        "Sheriff’s deputies arrested Sonja Jeanne Bragg, 45, at 1:21 a.m. Sunday, Dec. 13, on charges of methamphetamine possession and second-degree marijuana possession, according to the jail roster. Methamphetamine possession means holding the drug without a prescription.",
+        "Deputies arrested Bradley Rashawn Dubose, 25, at 11:02 a.m. Saturday, Dec. 12, on two felony failure-to-appear warrants and one other failure-to-appear warrant — warrants for missing a court date. He was booked Sunday. Both were in custody when the roster was re-read Sunday evening.",
+        "Bay Minette police booked one more person Sunday on a second-degree marijuana possession charge; she was released the same day and appears in the bookings table."
+      ],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        }
+      ]
+    },
+    {
       "id": "olivares-dui-summerdale-dec11",
       "date": "2026-12-11",
       "time": "01:33",
@@ -136,7 +161,7 @@
       "title": "DUI and drug arrest, Summerdale: Fransisco Enriquez Olivares",
       "body": [
         "Fransisco Enriquez Olivares, 25, was arrested by Summerdale police at 1:33 a.m. Friday, Dec. 11, according to the jail roster.",
-        "He was booked on charges of driving under the influence of a controlled substance — driving while impaired by drugs — along with possession of methamphetamine and of marijuana. He was in custody when the roster was read early Saturday."
+        "He was booked on charges of driving under the influence of a controlled substance — driving while impaired by drugs — along with possession of methamphetamine and of marijuana. He was still in custody when the roster was re-read Sunday evening."
       ],
       "sources": [
         {
@@ -255,13 +280,40 @@
     ],
     "new": [
       {
+        "case": "Bkg #256120",
+        "defendant": "Rose M Andrews, 66",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-13",
+        "arrest": "12/13/2026 10:16",
+        "charges": "Marijuana possession, second degree",
+        "released": true
+      },
+      {
+        "case": "Bkg #256119",
+        "defendant": "Bradley Rashawn Dubose, 25",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-13",
+        "arrest": "12/12/2026 11:02",
+        "charges": "Failure to appear (felony, two counts); failure to appear",
+        "released": false
+      },
+      {
+        "case": "Bkg #256118",
+        "defendant": "Sonja Jeanne Bragg, 45",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-13",
+        "arrest": "12/13/2026 01:21",
+        "charges": "Methamphetamine possession; marijuana possession, second degree",
+        "released": false
+      },
+      {
         "case": "Bkg #256117",
         "defendant": "Sammy Lee Curtis, 37",
         "agency": "Baldwin County Sheriff",
         "date": "2026-12-13",
         "arrest": "12/13/2026 00:30",
         "charges": "Driving under the influence (alcohol)",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256116",
@@ -279,7 +331,7 @@
         "date": "2026-12-12",
         "arrest": "12/12/2026 23:20",
         "charges": "Failure to appear, comply or pay",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256114",
@@ -297,7 +349,7 @@
         "date": "2026-12-12",
         "arrest": "12/12/2026 18:40",
         "charges": "Driving under the influence (alcohol)",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256112",
@@ -324,7 +376,7 @@
         "date": "2026-12-12",
         "arrest": "12/12/2026 09:53",
         "charges": "Harassment (family)",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256101",
@@ -657,7 +709,7 @@
         "date": "2026-12-10",
         "arrest": "12/09/2026 22:33",
         "charges": "Chemical endangerment of a child",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256041",
@@ -1301,13 +1353,48 @@
     ],
     "new_list": [
       {
+        "case": "Bkg #256120",
+        "defendant": "Rose M Andrews, 66",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-13",
+        "arrest": "12/13/2026 10:16",
+        "charges": "Marijuana possession, second degree",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-303796-140769-110212-Mugshot-1.jpg",
+          "booking": "Bkg #256120"
+        }
+      },
+      {
+        "case": "Bkg #256119",
+        "defendant": "Bradley Rashawn Dubose, 25",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-13",
+        "arrest": "12/12/2026 11:02",
+        "charges": "Failure to appear (felony, two counts); failure to appear",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-397525-241716-216219-Mugshot-1.jpg",
+          "booking": "Bkg #256119"
+        }
+      },
+      {
+        "case": "Bkg #256118",
+        "defendant": "Sonja Jeanne Bragg, 45",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-13",
+        "arrest": "12/13/2026 01:21",
+        "charges": "Methamphetamine possession; marijuana possession, second degree",
+        "released": false
+      },
+      {
         "case": "Bkg #256117",
         "defendant": "Sammy Lee Curtis, 37",
         "agency": "Baldwin County Sheriff",
         "date": "2026-12-13",
         "arrest": "12/13/2026 00:30",
         "charges": "Driving under the influence (alcohol)",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256116",
@@ -1325,7 +1412,7 @@
         "date": "2026-12-12",
         "arrest": "12/12/2026 23:20",
         "charges": "Failure to appear, comply or pay",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256114",
@@ -1347,7 +1434,7 @@
         "date": "2026-12-12",
         "arrest": "12/12/2026 18:40",
         "charges": "Driving under the influence (alcohol)",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-73379-11146-3380-Mugshot-1.jpg",
           "booking": "Bkg #256113"
@@ -1382,7 +1469,7 @@
         "date": "2026-12-12",
         "arrest": "12/12/2026 09:53",
         "charges": "Harassment (family)",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-330569-129534-98995-Mugshot-1.jpg",
           "booking": "Bkg #256103"
@@ -1616,13 +1703,19 @@
         }
       }
     ],
-    "list_note": "Every booking at the Baldwin County jail with an admit date of Dec. 11–13, newest first, as booked by the arresting agency. Read at about 4:45 a.m. Sunday, Dec. 13; two Dec. 13 admits were listed at that time. Immigration detainers in the same days are not listed (19 for Dec. 11–12, none yet for Dec. 13). The weekly count by agency (Nov. 30–Dec. 6) excludes 41 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
+    "list_note": "Every booking at the Baldwin County jail with an admit date of Dec. 11–13, newest first, as booked by the arresting agency. Re-read at about 9:30 p.m. Sunday, Dec. 13; five Dec. 13 criminal bookings were listed at that time. Four more Dec. 13 records showed no arresting agency and no charges and are not listed. Immigration detainers in the same days are not listed (19 for Dec. 11–12, 2 for Dec. 13). The weekly count by agency (Nov. 30–Dec. 6) excludes 41 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
   },
   "city_arrests": [
     {
       "agency": "Daphne Police",
       "window": "Nov. 14–Dec. 13",
       "rows": [
+        {
+          "name": "Frankie Earl Collier",
+          "when": "12/13 01:26",
+          "offense": "Public Intoxication",
+          "where": "I-XX Exit XX"
+        },
         {
           "name": "Jennifer Marie Bostwick",
           "when": "12/12 21:57",
@@ -2555,7 +2648,7 @@
       "case": "Bkg #256042",
       "defendant": "Jonalin Lee-Ann Sasser",
       "level": "Booked (arrest-grade)",
-      "charges": "Chemical endangerment of a child. In custody (roster read Dec. 13). Worth a paid court look-up.",
+      "charges": "Chemical endangerment of a child. Released (roster read Dec. 13, evening). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
       "last_docket": "2026-12-13"
@@ -3196,31 +3289,31 @@
       "name": "BCSO jail roster",
       "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL",
       "status": "read",
-      "note": "Read in Claude in Chrome about 4:45 a.m. Sunday, Dec. 13. Last 24 Hour Admits showed 2 (both Dec. 13: sheriff’s office and Bay Minette police). Last 7 Days Admits showed 166 (112 criminal bookings, 54 immigration detainers), all nine pages read; Dec. 11 and 12 re-read within it (12 and 13 criminal bookings)."
+      "note": "Morning read about 4:45 a.m. Sunday: Last 24 Hour Admits 2; Last 7 Days 166. Evening re-read about 9:30 p.m. Sunday in Claude in Chrome: Last 24 Hour Admits showed 0 even though the 7-day list carries Dec. 13 admits; Last 7 Days Admits showed 175 (115 criminal bookings, 56 immigration detainers, 4 Dec. 13 records with no agency or charges), all nine pages read and de-duplicated. Three new criminal bookings since morning (Dec. 13); five earlier bookings now marked released. Two new booking photos."
     },
     {
       "name": "Daphne PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=DaphnePDAL",
       "status": "read",
-      "note": "Dec. 10–13 searched at about 4:55 a.m. Sunday: 13 rows, 3 new (Dec. 12: two DUI, one marijuana possession). One Dec. 11 location revised by the log."
+      "note": "Morning: Dec. 10–13 searched, 13 rows. Evening re-read Dec. 11–13 about 9:35 p.m.: 9 rows, 1 new (Dec. 13, 1:26 a.m.: public intoxication)."
     },
     {
       "name": "Fairhope PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=FairhopePDAL",
       "status": "read",
-      "note": "Dec. 9–13 searched at about 5:00 a.m. Sunday: 6 rows, 1 new (Dec. 12: failure to appear, no driver’s licence). Nothing posted for Dec. 10 or 13."
+      "note": "Morning: Dec. 9–13 searched, 6 rows. Evening re-read Dec. 11–13 about 9:40 p.m.: 4 rows, none new. Nothing posted for Dec. 13."
     },
     {
       "name": "BCSO Facebook",
       "url": "https://www.facebook.com/SheriffOfBaldwin",
       "status": "read",
-      "note": "Read early Sunday; newest posts still Dec. 11 (foundation family day, toy-drive donation). No arrest releases since Dec. 8."
+      "note": "Re-read Sunday evening: newest post is a toy-drive results thank-you; no arrest releases since Dec. 8."
     },
     {
       "name": "Baldwin County DA Facebook",
       "url": "https://www.facebook.com/baldwincountydaoffice",
       "status": "read",
-      "note": "Read early Sunday; newest post still Nov. 13. No verdicts or sentences."
+      "note": "Re-read Sunday evening; no new posts since Nov. 13. No verdicts or sentences."
     },
     {
       "name": "Daphne PD Facebook",
@@ -3232,31 +3325,31 @@
       "name": "U.S. Attorney, S.D. Alabama",
       "url": "https://www.justice.gov/usao-sdal/pr",
       "status": "read",
-      "note": "Index read early Sunday; newest release still Dec. 2."
+      "note": "Index re-read Sunday evening; newest release still Dec. 2."
     },
     {
       "name": "ALEA press releases",
       "url": "https://www.alea.gov/press-releases",
       "status": "read",
-      "note": "Read early Sunday; newest release still Dec. 8. Nothing for Baldwin."
+      "note": "Re-read Sunday evening; newest release still Dec. 8. Nothing for Baldwin."
     },
     {
       "name": "Alabama Attorney General",
       "url": "https://www.alabamaag.gov/news/",
       "status": "read",
-      "note": "Read early Sunday; newest release still Dec. 3. Nothing for Baldwin."
+      "note": "Re-read Sunday evening; newest release still Dec. 3. Nothing for Baldwin."
     },
     {
       "name": "FOX10 Baldwin County",
       "url": "https://www.fox10tv.com/news/baldwin-county/",
       "status": "read",
-      "note": "Index read early Sunday. Dec. 13: a missing 79-year-old Enterprise woman was found dead in woods off CC Road in Elberta; the sheriff said foul play is not suspected — not a crime item, not used. Dec. 12: a vehicle struck the Robertsdale Senior Center early Saturday; under investigation, no charges reported — not used."
+      "note": "Index read early Sunday. Dec. 13: a missing 79-year-old Enterprise woman was found dead in woods off CC Road in Elberta; the sheriff said foul play is not suspected — not a crime item, not used. Dec. 12: a vehicle struck the Robertsdale Senior Center early Saturday; under investigation, no charges reported — not used. Evening re-read: Dec. 13 items are power outages, parades and park work; no new Baldwin crime items."
     },
     {
       "name": "WKRG Baldwin County",
       "url": "https://www.wkrg.com/baldwin-county/",
       "status": "read",
-      "note": "Index read early Sunday: Robertsdale Senior Center crash (no charges reported); no other new Baldwin crime items."
+      "note": "Index read early Sunday: Robertsdale Senior Center crash (no charges reported); no other new Baldwin crime items. Not re-read this evening."
     },
     {
       "name": "NBC 15 / WPMI",
