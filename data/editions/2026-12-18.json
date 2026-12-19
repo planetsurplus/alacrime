@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "compiled": "2026-12-18T05:20:00-06:00",
+  "compiled": "2026-12-18T20:40:00-06:00",
   "window": "Dec. 15–18, 2026",
-  "summary": "Twenty-two people were booked into the county jail on Thursday, Dec. 17, among them a 55-year-old man booked by sheriff’s deputies on first-degree sodomy and sexual abuse charges and seven people held on drug court sanctions. A man investigated by the sheriff’s office was sentenced in federal court to life plus 10 years for child sexual abuse, and FOX10 reported a grand jury indictment in a November 2025 fatal crash.",
+  "summary": "Ten people had been booked into the county jail on Friday, Dec. 18, by early evening, among them a 39-year-old man booked by sheriff’s deputies on a manslaughter charge. A former controller of a Daphne cancer center was sentenced in federal court to two years for theft, FOX10 reported, and 22 people were booked on Thursday, Dec. 17, including a man booked on first-degree sodomy and sexual abuse charges.",
   "commentary": null,
   "filings": {
     "window": "Dec. 7–13",
@@ -74,6 +74,96 @@
     ],
     "new": [
       {
+        "case": "Bkg #256248",
+        "defendant": "Mark Tyler Lewis, 34",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026 17:00",
+        "charges": "Order of commitment",
+        "released": false
+      },
+      {
+        "case": "Bkg #256246",
+        "defendant": "James Russell Lowe, 37",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026 16:00",
+        "charges": "Federal Inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #256245",
+        "defendant": "Antonio Rico Rodgers, 48",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026",
+        "charges": "Federal Inmate",
+        "released": false
+      },
+      {
+        "case": "Bkg #256240",
+        "defendant": "Zachary Michael Winter, 39",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026 13:12",
+        "charges": "Manslaughter-Non-Family Other Weapon",
+        "released": false
+      },
+      {
+        "case": "Bkg #256239",
+        "defendant": "Jalia Alicia Jones, 22",
+        "agency": "Ala. Dept. of Corrections",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026 12:24",
+        "charges": "Detainer for hold; Parole revocation",
+        "released": true
+      },
+      {
+        "case": "Bkg #256238",
+        "defendant": "Natalie Reese Pierantonis, 26",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026",
+        "charges": "Failure to Appear Felony",
+        "released": false
+      },
+      {
+        "case": "Bkg #256237",
+        "defendant": "Lakeisha Michelle Chestnut, 50",
+        "agency": "Not listed on roster",
+        "date": "2026-12-18",
+        "arrest": "Not listed",
+        "charges": "Buying/Receiving Stolen Property",
+        "released": false
+      },
+      {
+        "case": "Bkg #256235",
+        "defendant": "James Kevin Curry, 42",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026 11:06",
+        "charges": "Alias driving while suspended; Failure to Appear; Failure to Appear Traffic",
+        "released": false
+      },
+      {
+        "case": "Bkg #256234",
+        "defendant": "Michael Alan Reed, 49",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-18",
+        "arrest": "12/17/2026 11:09",
+        "charges": "Possession of Dangerous Drugs; Drug Paraphernalia-1st Offense",
+        "released": false
+      },
+      {
+        "case": "Bkg #256233",
+        "defendant": "Demetrius Deshan Baker, 35",
+        "agency": "State Troopers",
+        "date": "2026-12-18",
+        "arrest": "12/17/2026 13:19",
+        "charges": "Driving Under the Influence (Alcohol)",
+        "released": true
+      },
+      {
         "case": "Bkg #256232",
         "defendant": "Chase James Wussick, 32",
         "agency": "U.S. Marshals",
@@ -125,7 +215,7 @@
         "date": "2026-12-17",
         "arrest": "12/17/2026 15:32",
         "charges": "Drug Court Sanction",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256225",
@@ -143,7 +233,7 @@
         "date": "2026-12-17",
         "arrest": "12/17/2026 15:39",
         "charges": "Drug Court Sanction",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256223",
@@ -152,7 +242,7 @@
         "date": "2026-12-17",
         "arrest": "12/17/2026 15:29",
         "charges": "Drug Court Sanction",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256222",
@@ -170,7 +260,7 @@
         "date": "2026-12-17",
         "arrest": "12/17/2026 13:32",
         "charges": "Drug Court Sanction",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256210",
@@ -836,7 +926,7 @@
         "date": "2026-12-11",
         "arrest": "12/11/2026",
         "charges": "Probation violation",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256083",
@@ -958,6 +1048,136 @@
     ],
     "new_list": [
       {
+        "case": "Bkg #256248",
+        "defendant": "Mark Tyler Lewis, 34",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026 17:00",
+        "charges": "Order of commitment",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-473405-256248-249397-Mugshot-1.jpg",
+          "booking": "Bkg #256248"
+        }
+      },
+      {
+        "case": "Bkg #256246",
+        "defendant": "James Russell Lowe, 37",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026 16:00",
+        "charges": "Federal Inmate",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-469518-256246-249398-Mugshot-1.jpg",
+          "booking": "Bkg #256246"
+        }
+      },
+      {
+        "case": "Bkg #256245",
+        "defendant": "Antonio Rico Rodgers, 48",
+        "agency": "U.S. Marshals",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026",
+        "charges": "Federal Inmate",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-213714-256245-249395-Mugshot-1.jpg",
+          "booking": "Bkg #256245"
+        }
+      },
+      {
+        "case": "Bkg #256240",
+        "defendant": "Zachary Michael Winter, 39",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026 13:12",
+        "charges": "Manslaughter-Non-Family Other Weapon",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-495984-256240-249385-Mugshot-1.jpg",
+          "booking": "Bkg #256240"
+        }
+      },
+      {
+        "case": "Bkg #256239",
+        "defendant": "Jalia Alicia Jones, 22",
+        "agency": "Ala. Dept. of Corrections",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026 12:24",
+        "charges": "Detainer for hold; Parole revocation",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-577992-256239-249381-Mugshot-1.jpg",
+          "booking": "Bkg #256239"
+        }
+      },
+      {
+        "case": "Bkg #256238",
+        "defendant": "Natalie Reese Pierantonis, 26",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026",
+        "charges": "Failure to Appear Felony",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-478146-256238-249383-Mugshot-1.jpg",
+          "booking": "Bkg #256238"
+        }
+      },
+      {
+        "case": "Bkg #256237",
+        "defendant": "Lakeisha Michelle Chestnut, 50",
+        "agency": "Not listed on roster",
+        "date": "2026-12-18",
+        "arrest": "Not listed",
+        "charges": "Buying/Receiving Stolen Property",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-577991-256237-249379-Mugshot-1.jpg",
+          "booking": "Bkg #256237"
+        }
+      },
+      {
+        "case": "Bkg #256235",
+        "defendant": "James Kevin Curry, 42",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-18",
+        "arrest": "12/18/2026 11:06",
+        "charges": "Alias driving while suspended; Failure to Appear; Failure to Appear Traffic",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-176106-256235-249377-Mugshot-1.jpg",
+          "booking": "Bkg #256235"
+        }
+      },
+      {
+        "case": "Bkg #256234",
+        "defendant": "Michael Alan Reed, 49",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-18",
+        "arrest": "12/17/2026 11:09",
+        "charges": "Possession of Dangerous Drugs; Drug Paraphernalia-1st Offense",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-201248-256234-249373-Mugshot-1.jpg",
+          "booking": "Bkg #256234"
+        }
+      },
+      {
+        "case": "Bkg #256233",
+        "defendant": "Demetrius Deshan Baker, 35",
+        "agency": "State Troopers",
+        "date": "2026-12-18",
+        "arrest": "12/17/2026 13:19",
+        "charges": "Driving Under the Influence (Alcohol)",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-409801-256233-249375-Mugshot-1.jpg",
+          "booking": "Bkg #256233"
+        }
+      },
+      {
         "case": "Bkg #256232",
         "defendant": "Chase James Wussick, 32",
         "agency": "U.S. Marshals",
@@ -1029,7 +1249,7 @@
         "date": "2026-12-17",
         "arrest": "12/17/2026 15:32",
         "charges": "Drug Court Sanction",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-224330-256226-249331-Mugshot-1.jpg",
           "booking": "Bkg #256226"
@@ -1055,7 +1275,7 @@
         "date": "2026-12-17",
         "arrest": "12/17/2026 15:39",
         "charges": "Drug Court Sanction",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-439125-256224-249329-Mugshot-1.jpg",
           "booking": "Bkg #256224"
@@ -1068,7 +1288,7 @@
         "date": "2026-12-17",
         "arrest": "12/17/2026 15:29",
         "charges": "Drug Court Sanction",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-577673-256223-249341-Mugshot-1.jpg",
           "booking": "Bkg #256223"
@@ -1094,7 +1314,7 @@
         "date": "2026-12-17",
         "arrest": "12/17/2026 13:32",
         "charges": "Drug Court Sanction",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-219326-256211-249327-Mugshot-1.jpg",
           "booking": "Bkg #256211"
@@ -1421,124 +1641,93 @@
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-307849-254209-243381-Mugshot-1.jpg",
           "booking": "Bkg #256169"
         }
-      },
-      {
-        "case": "Bkg #256168",
-        "defendant": "Jasean Dante French, 23",
-        "agency": "Bay Minette PD",
-        "date": "2026-12-15",
-        "arrest": "12/15/2026 23:03",
-        "charges": "Obstructing governmental operations; resisting arrest; no driver’s license",
-        "released": true,
-        "photo": {
-          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-479354-209669-178563-Mugshot-1.jpg",
-          "booking": "Bkg #256168"
-        }
-      },
-      {
-        "case": "Bkg #256167",
-        "defendant": "Christopher Michael Butler, 48",
-        "agency": "Baldwin County Sheriff",
-        "date": "2026-12-15",
-        "arrest": "12/15/2026 21:42",
-        "charges": "Theft of property, third degree; possession of dangerous drugs",
-        "released": false,
-        "photo": {
-          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-494756-246879-224860-Mugshot-1.jpg",
-          "booking": "Bkg #256167"
-        }
-      },
-      {
-        "case": "Bkg #256166",
-        "defendant": "James Thomas Robinette, 67",
-        "agency": "Bay Minette PD",
-        "date": "2026-12-15",
-        "arrest": "12/15/2026 19:45",
-        "charges": "Drug paraphernalia, first offense; possessing stolen property; marijuana possession; possession of brass knuckles",
-        "released": true
-      },
-      {
-        "case": "Bkg #256165",
-        "defendant": "Norman Dantrell Reynolds, 47",
-        "agency": "Baldwin County Sheriff",
-        "date": "2026-12-15",
-        "arrest": "12/15/2026 20:19",
-        "charges": "Obstructing governmental operations",
-        "released": true,
-        "photo": {
-          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-245795-249729-232492-Mugshot-1.jpg",
-          "booking": "Bkg #256165"
-        }
-      },
-      {
-        "case": "Bkg #256161",
-        "defendant": "Harold Marshall, 55",
-        "agency": "Baldwin County Sheriff",
-        "date": "2026-12-15",
-        "arrest": "12/15/2026",
-        "charges": "Probation revocation",
-        "released": false,
-        "photo": {
-          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-191461-250499-234287-Mugshot-1.jpg",
-          "booking": "Bkg #256161"
-        }
-      },
-      {
-        "case": "Bkg #256156",
-        "defendant": "Bradley Dewayne Kenny, 52",
-        "agency": "U.S. Marshals",
-        "date": "2026-12-15",
-        "arrest": "12/15/2026 14:10",
-        "charges": "Federal inmate hold",
-        "released": false,
-        "photo": {
-          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-265896-219899-188745-Mugshot-1.jpg",
-          "booking": "Bkg #256156"
-        }
-      },
-      {
-        "case": "Bkg #256151",
-        "defendant": "Cody Gordon Scott, 28",
-        "agency": "Ala. Dept. of Corrections",
-        "date": "2026-12-15",
-        "arrest": "12/15/2026 11:00",
-        "charges": "Parole violation",
-        "released": false,
-        "photo": {
-          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-442478-253633-240921-Mugshot-1.jpg",
-          "booking": "Bkg #256151"
-        }
-      },
-      {
-        "case": "Bkg #256150",
-        "defendant": "Dwyane Lashaune Koen, 29",
-        "agency": "Bay Minette PD",
-        "date": "2026-12-15",
-        "arrest": "12/15/2026 12:17",
-        "charges": "Receiving a stolen vehicle; failure to appear/comply/pay (two); one more charge not shown on the roster card",
-        "released": false,
-        "photo": {
-          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-419381-225446-193929-Mugshot-1.jpg",
-          "booking": "Bkg #256150"
-        }
-      },
-      {
-        "case": "Bkg #256149",
-        "defendant": "Hannah Lee Lammon, 26",
-        "agency": "Baldwin County Sheriff",
-        "date": "2026-12-15",
-        "arrest": "12/15/2026 05:13",
-        "charges": "Theft of property, second degree; failure to appear (felony)",
-        "released": true,
-        "photo": {
-          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-396412-254987-245270-Mugshot-1.jpg",
-          "booking": "Bkg #256149"
-        }
       }
     ],
-    "list_note": "Bookings at the Baldwin County jail with an admit date of Dec. 15–17, newest first, as booked by the arresting agency; roster read early Friday, Dec. 18, when no Dec. 18 admits had been posted. Charges are booked charges, not filed charges. Two Dec. 16 safekeeping holds for the Escambia County, Alabama, sheriff are administrative holds, not new arrests; two Dec. 17 U.S. Marshals federal-inmate bookings are federal holds. Immigration detainers are not listed, and two Dec. 17 records showing no agency or charges are not listed. Kelly Marie Lowe is listed under Daphne police, whose own log shows her arrest late Dec. 16; the roster lists the sheriff’s office. The weekly count by agency (Dec. 7–13) excludes 49 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
+    "list_note": "Bookings at the Baldwin County jail with an admit date of Dec. 16–18, newest first, as booked by the arresting agency; roster re-read early Friday evening, Dec. 18. Charges are booked charges, not filed charges. Two Dec. 16 safekeeping holds for the Escambia County, Alabama, sheriff are administrative holds, not new arrests; U.S. Marshals federal-inmate bookings are federal holds. Immigration detainers are not listed, and four records showing no agency or charges (two Dec. 17, two Dec. 18) are not listed; Lakeisha Michelle Chestnut’s Dec. 18 record shows a charge but no arresting agency. Kelly Marie Lowe is listed under Daphne police, whose own log showed her arrest late Dec. 16; the roster lists the sheriff’s office. The weekly count by agency (Dec. 7–13) excludes 49 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
   },
   "entries": [
+    {
+      "id": "winter-manslaughter-dec18",
+      "date": "2026-12-18",
+      "time": "13:12",
+      "place": "Baldwin County",
+      "agency": "Baldwin County Sheriff",
+      "category": "violent",
+      "severity": "other",
+      "cases": [
+        "Bkg #256240"
+      ],
+      "title": "Manslaughter arrest: Zachary Michael Winter",
+      "body": [
+        "Sheriff’s deputies arrested Zachary Michael Winter, 39, at 1:12 p.m. on Friday, Dec. 18, and booked him into the county jail on a manslaughter charge, the jail roster shows. He was in custody Friday evening. The sheriff’s office had posted no release about the arrest, and no news report on it had been found, as of Friday evening.",
+        "The roster lists the charge as “Manslaughter-Non-Family Other Weapon” — a charge of recklessly causing another person’s death; the jail’s coding marks the person who died as not a family member. This is a booked charge, not a filed charge."
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        }
+      ],
+      "photo": {
+        "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-495984-256240-249385-Mugshot-1.jpg",
+        "booking": "Bkg #256240"
+      }
+    },
+    {
+      "id": "walsh-federal-sentence-dec18",
+      "date": "2026-12-18",
+      "place": "Mobile (U.S. District Court)",
+      "agency": "U.S. District Court, S.D. Alabama",
+      "category": "court",
+      "severity": "other",
+      "cases": [],
+      "title": "Federal sentence, theft from a Daphne cancer center: Colin David Walsh",
+      "body": [
+        "U.S. District Judge Kristi DuBose on Friday, Dec. 18, sentenced Colin David Walsh, the former controller of the Southern Cancer Center in Daphne, to two years in prison, FOX10 News reported. He pleaded guilty in April to theft in connection with health care and admitted using company money for unauthorized Christmas bonuses, first-class travel and other personal expenses, according to the report.",
+        "FOX10 reported that court records put the loss at $478,231, which the judge ordered repaid — $141,149 to the U.S. Oncology Network and $337,082 to AIG Claims — plus $58,289 to Luna Beach Investors Inc., an Orange Beach business that hired him in July 2024 and where prosecutors alleged he mishandled the business account; he was not charged over that conduct. The U.S. Attorney’s Office had not posted a release on the sentence as of Friday evening."
+      ],
+      "tags": [
+        "Sentenced"
+      ],
+      "sources": [
+        {
+          "label": "FOX10 News",
+          "url": "https://www.fox10tv.com/2026/12/18/former-controller-daphne-company-sentenced-2-years-embezzling-roughly-500000/"
+        }
+      ]
+    },
+    {
+      "id": "arrests-dec18-other",
+      "date": "2026-12-18",
+      "place": "Baldwin County",
+      "agency": "Baldwin County Sheriff; State Troopers; U.S. Marshals; Ala. Dept. of Corrections",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "Bkg #256233",
+        "Bkg #256234",
+        "Bkg #256235",
+        "Bkg #256237",
+        "Bkg #256238",
+        "Bkg #256239",
+        "Bkg #256245",
+        "Bkg #256246",
+        "Bkg #256248"
+      ],
+      "title": "Other Dec. 18 bookings: drugs, DUI, stolen property and warrants",
+      "body": [
+        "Sheriff’s deputies booked Michael Alan Reed, 49, on Friday, Dec. 18, on charges of possessing dangerous drugs and drug paraphernalia, first offence; the roster gives his arrest as Thursday, Dec. 17, at 11:09 a.m. State troopers booked Demetrius Deshan Baker, 35, on a charge of driving under the influence of alcohol, with an arrest stamp of 1:19 p.m. Thursday; he was released Friday. Lakeisha Michelle Chestnut, 50, was booked on a charge of buying or receiving stolen property — possessing property known to be stolen; the roster lists no arresting agency.",
+        "Deputies booked James Kevin Curry, 42, on traffic warrants, including driving while suspended and failure to appear; Natalie Reese Pierantonis, 26, on a felony failure-to-appear warrant — a warrant for missing a court date in a felony case; and Mark Tyler Lewis, 34, on an order of commitment, a judge’s order sending someone to jail. The Alabama Department of Corrections booked Jalia Alicia Jones, 22, on a parole-revocation hold; she was released the same day. The U.S. Marshals booked Antonio Rico Rodgers, 48, and James Russell Lowe, 37, as federal inmates. All except Baker and Jones were in custody Friday evening. These are booked charges, not filed charges."
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        }
+      ]
+    },
     {
       "id": "snyder-federal-sentence-dec17",
       "date": "2026-12-17",
@@ -1748,7 +1937,7 @@
       ],
       "title": "Drug court sanctions: 7 booked Thursday",
       "body": [
-        "Seven people were booked into the county jail on drug court sanctions on Thursday, Dec. 17, the jail roster shows — a short jail stay ordered by the drug court judge for breaking program rules. All seven were in custody Friday morning.",
+        "Seven people were booked into the county jail on drug court sanctions on Thursday, Dec. 17, the jail roster shows — a short jail stay ordered by the drug court judge for breaking program rules. By Friday evening the roster listed four of them — Krome, New, Lazzari and Parker — as released Dec. 18.",
         "They are Jessica Louise Risinger, 49; Brian Martin Krome, 53; Johnathon Zack New, 45; Sean Alexander Lazzari, 22; Joe Louis Pritchett Jr., 60; Kristen Dianne Parker, 46; and Chardeny Ruth Cox, 36. A sanction is not a new criminal charge."
       ],
       "tags": [],
@@ -3255,6 +3444,15 @@
   ],
   "open_cases": [
     {
+      "case": "Bkg #256240",
+      "defendant": "Zachary Michael Winter",
+      "level": "Booked (arrest-grade)",
+      "charges": "Manslaughter, as booked by the sheriff’s office Dec. 18. In custody Friday evening. Worth a paid court look-up.",
+      "next": "Not known",
+      "agency": "Baldwin County Sheriff",
+      "last_docket": "2026-12-18"
+    },
+    {
       "case": "Bkg #256207",
       "defendant": "Mark James Williams",
       "level": "Booked (arrest-grade)",
@@ -3971,31 +4169,31 @@
       "name": "BCSO jail roster",
       "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL",
       "status": "read",
-      "note": "Read early Friday, Dec. 18 (about 4:45–5:05 a.m.) in Claude in Chrome. Last 24 Hour Admits: 0 records; no Dec. 18 admits posted. Last 7 Days Admits: 159 records (Dec. 11–17), all eight pages read and de-duplicated: 69 immigration detainers (10 on Dec. 17), 2 Dec. 17 records with no agency or charges, and 88 other bookings. 24 new Dec. 17 bookings since Thursday’s read, 22 of them listed (Bkg #256199–256232); Dec. 15–16 re-read, no new admits for those days, release status updated. Booking photos collected from the roster cards for the bookings table and single-person entries; no NoMugshot cards."
+      "note": "Re-read Friday evening, Dec. 18, in Claude in Chrome. Last 24 Hour Admits: 0 records (“No admissions in the last 24 hours”), although the 7-day list shows 16 Dec. 18 admits — the 24-hour button appears not to count them. Last 7 Days Admits: 175 records (Dec. 11–18), all nine pages read and de-duplicated: 74 immigration detainers (5 on Dec. 18), 4 records with no agency or charges (two Dec. 17, two Dec. 18), and 97 other bookings. 10 new Dec. 18 bookings listed (Bkg #256233–256248). Release status updated: five bookings released Dec. 18 (#256093, #256211, #256223, #256224, #256226). Booking photos collected for all 10 new bookings; one NoMugshot card (a no-agency record, not listed). Morning read (4:45–5:05 a.m.): 0 in 24 hours, 159 in 7 days."
     },
     {
       "name": "Daphne PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=DaphnePDAL",
       "status": "read",
-      "note": "Dec. 15–18 searched early Friday: 15 rows, 10 new (seven Dec. 17 arrests, three late Dec. 16 arrests)."
+      "note": "Dec. 16–18 re-searched Friday evening: 11 rows, nothing new since the morning (newest Dec. 17, 10:38 p.m.). The two late-Dec. 16 receiving-stolen-property rows (Kelly Marie Lowe and one other person) seen in the morning no longer appear on the log this evening; the Lowe entry is kept, as the arrest is on the county roster. Morning: Dec. 15–18, 15 rows."
     },
     {
       "name": "Fairhope PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=FairhopePDAL",
       "status": "read",
-      "note": "Dec. 14–18 searched early Friday: 5 rows, nothing new."
+      "note": "Dec. 15–18 re-searched Friday evening: 3 rows, nothing new (newest Dec. 15). Morning: Dec. 14–18, 5 rows, nothing new."
     },
     {
       "name": "BCSO Facebook",
       "url": "https://www.facebook.com/SheriffOfBaldwin",
       "status": "read",
-      "note": "Read early Friday: no new posts since the two Dec. 16 posts."
+      "note": "Re-read Friday evening: one new post, Dec. 18, 5:01 a.m. — a notice on towing vehicles left at county boat launches, not a crime item. No crime releases since the two Dec. 16 posts."
     },
     {
       "name": "Baldwin County DA Facebook",
       "url": "https://www.facebook.com/baldwincountydaoffice",
       "status": "read",
-      "note": "Read early Friday: newest post still Dec. 16, 1:25 p.m. (Smith-Bracy sentence)."
+      "note": "Re-read Friday evening: newest post still Dec. 16, 1:25 p.m. (Smith-Bracy sentence)."
     },
     {
       "name": "Daphne PD Facebook",
@@ -4007,31 +4205,31 @@
       "name": "U.S. Attorney, S.D. Alabama",
       "url": "https://www.justice.gov/usao-sdal/pr",
       "status": "read",
-      "note": "Index read early Friday: two Dec. 17 releases — the Snyder sentence (a Baldwin County Sheriff’s Office case, now an entry) and a Theodore (Mobile County) machine-gun case, out of area."
+      "note": "Index re-read Friday evening: newest releases still the two Dec. 17 items (Snyder sentence, an entry; Theodore machine-gun case, out of area). No release yet on the Dec. 18 Walsh sentence reported by FOX10."
     },
     {
       "name": "ALEA press releases",
       "url": "https://www.alea.gov/press-releases",
       "status": "read",
-      "note": "Read early Friday; newest release still the Dec. 8 work-zone notice."
+      "note": "Re-read Friday evening; newest release still the Dec. 8 work-zone notice."
     },
     {
       "name": "Alabama Attorney General",
       "url": "https://www.alabamaag.gov/news/",
       "status": "read",
-      "note": "Index read early Friday; newest release still Dec. 16 (staff graduation, not crime)."
+      "note": "Index re-read Friday evening: one new Dec. 18 release, an appeals ruling upholding a Mobile County murder conviction — out of area."
     },
     {
       "name": "FOX10 Baldwin County",
       "url": "https://www.fox10tv.com/news/baldwin-county/",
       "status": "read",
-      "note": "Index read early Friday: new crime items are the Dec. 18 Cruz indictment report and the Dec. 17 Snyder sentence (both entries); the Dec. 17 Foley juvenile arrests item was already an entry."
+      "note": "Index re-read Friday evening: new crime item is the Dec. 18 Walsh federal sentence (an entry); other new Dec. 18 items (boat-launch towing, I-10 widening) are not crime. No report found on the Dec. 18 manslaughter booking."
     },
     {
       "name": "WKRG Baldwin County",
       "url": "https://www.wkrg.com/baldwin-county/",
       "status": "read",
-      "note": "Index read early Friday: Dec. 17 item identifying the Dec. 16 Daphne crash victim (entry updated, name not published); Foley juvenile arrests already an entry."
+      "note": "Index re-read Friday evening: new Dec. 18 item on a U.S. 90 crash near Seminole, lanes since reopened — no injuries, deaths or charges reported, so not an entry. Nothing on the manslaughter booking."
     },
     {
       "name": "NBC 15 / WPMI",
