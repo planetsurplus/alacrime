@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
-  "compiled": "2026-12-19T04:47:00-06:00",
+  "compiled": "2026-12-19T22:00:00-06:00",
   "window": "Dec. 16–19, 2026",
-  "summary": "Sheriff’s deputies arrested a 34-year-old man late Friday, Dec. 18, on a domestic violence by strangulation charge, and two people had been booked into the county jail on Saturday, Dec. 19, by early morning. Five more bookings from Dec. 17–18 appeared on the roster overnight, and Foley police said two juveniles were arrested after a string of vehicle break-ins.",
+  "summary": "Daphne police booked a 39-year-old man already charged this month with child sexual abuse on four counts of possessing child pornography, and sheriff’s deputies booked a 38-year-old man on a first-degree elder financial exploitation charge on Saturday, Dec. 19. Sheriff’s deputies arrested a 34-year-old man late Friday on a domestic violence by strangulation charge; 15 people were booked Saturday by evening, not counting immigration detainers.",
   "commentary": null,
   "filings": {
     "window": "Dec. 7–13",
@@ -74,6 +74,123 @@
     ],
     "new": [
       {
+        "case": "Bkg #256271",
+        "defendant": "Shaqona L. Byrd, 38",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/12/2026 09:53",
+        "charges": "Harassment, family",
+        "released": false
+      },
+      {
+        "case": "Bkg #256270",
+        "defendant": "James David Stocks Jr., 38",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/19/2026 08:00",
+        "charges": "Financial exploitation of the elderly, first degree",
+        "released": false
+      },
+      {
+        "case": "Bkg #256269",
+        "defendant": "Not named (immigration hold), 23",
+        "agency": "Foley PD",
+        "date": "2026-12-19",
+        "arrest": "12/19/2026 03:28",
+        "charges": "Attempting to elude police; driving under the influence (alcohol)",
+        "released": false
+      },
+      {
+        "case": "Bkg #256262",
+        "defendant": "Jamylan D. Edwards, 19",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026",
+        "charges": "Attempting to elude police",
+        "released": false
+      },
+      {
+        "case": "Bkg #256261",
+        "defendant": "James Lee Parlegreco, 59",
+        "agency": "Orange Beach PD",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026 11:07",
+        "charges": "Methamphetamine possession; drug paraphernalia, first offence",
+        "released": true
+      },
+      {
+        "case": "Bkg #256260",
+        "defendant": "Cleveland Cook, 39",
+        "agency": "Daphne PD",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026 13:29",
+        "charges": "Possession of child pornography (four counts)",
+        "released": false
+      },
+      {
+        "case": "Bkg #256259",
+        "defendant": "Daniel Tyler Morris, 28",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026 20:19",
+        "charges": "Possession of dangerous drugs; drug paraphernalia, first offence; unlawful hemp products",
+        "released": true
+      },
+      {
+        "case": "Bkg #256258",
+        "defendant": "Jason Duane Davis, 34",
+        "agency": "Robertsdale PD",
+        "date": "2026-12-19",
+        "arrest": "12/19/2026 00:34",
+        "charges": "Methamphetamine possession; drug paraphernalia, first offence",
+        "released": true
+      },
+      {
+        "case": "Bkg #256257",
+        "defendant": "Jarred Alexander Jackson, 19",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026 21:30",
+        "charges": "Possession of marijuana, second degree",
+        "released": true
+      },
+      {
+        "case": "Bkg #256256",
+        "defendant": "Roy E. Littleton, 59",
+        "agency": "Orange Beach PD",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026 11:07",
+        "charges": "Methamphetamine possession; drug paraphernalia, second offence",
+        "released": true
+      },
+      {
+        "case": "Bkg #256255",
+        "defendant": "Rosa Marie Mack, 64",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/19/2026 01:30",
+        "charges": "Harassment, family; possession of dangerous drugs; promoting prison contraband (drugs)",
+        "released": false
+      },
+      {
+        "case": "Bkg #256254",
+        "defendant": "Keairra Jamesha Marcia Mason, 29",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-19",
+        "arrest": "12/19/2026 09:31",
+        "charges": "Failure to appear/comply/pay (five counts)",
+        "released": true
+      },
+      {
+        "case": "Bkg #256253",
+        "defendant": "Barsha Khandker Martin, 40",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-19",
+        "arrest": "12/19/2026 00:00",
+        "charges": "Driving under the influence (alcohol)",
+        "released": true
+      },
+      {
         "case": "Bkg #256252",
         "defendant": "Kevin Eugene Willis, 34",
         "agency": "Baldwin County Sheriff",
@@ -89,7 +206,7 @@
         "date": "2026-12-19",
         "arrest": "12/18/2026 23:45",
         "charges": "Alias writ of arrest (two counts)",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256249",
@@ -386,7 +503,7 @@
         "date": "2026-12-17",
         "arrest": "12/17/2026 12:56",
         "charges": "Failure to Appear Traffic (4 counts)",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256203",
@@ -976,6 +1093,158 @@
     ],
     "new_list": [
       {
+        "case": "Bkg #256271",
+        "defendant": "Shaqona L. Byrd, 38",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/12/2026 09:53",
+        "charges": "Harassment, family",
+        "released": false
+      },
+      {
+        "case": "Bkg #256270",
+        "defendant": "James David Stocks Jr., 38",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/19/2026 08:00",
+        "charges": "Financial exploitation of the elderly, first degree",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-560689-256270-249447-Mugshot-1.jpg",
+          "booking": "Bkg #256270"
+        }
+      },
+      {
+        "case": "Bkg #256262",
+        "defendant": "Jamylan D. Edwards, 19",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026",
+        "charges": "Attempting to elude police",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-577999-256262-249431-Mugshot-1.jpg",
+          "booking": "Bkg #256262"
+        }
+      },
+      {
+        "case": "Bkg #256261",
+        "defendant": "James Lee Parlegreco, 59",
+        "agency": "Orange Beach PD",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026 11:07",
+        "charges": "Methamphetamine possession; drug paraphernalia, first offence",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-275912-256261-249433-Mugshot-1.jpg",
+          "booking": "Bkg #256261"
+        }
+      },
+      {
+        "case": "Bkg #256260",
+        "defendant": "Cleveland Cook, 39",
+        "agency": "Daphne PD",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026 13:29",
+        "charges": "Possession of child pornography (four counts)",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-577894-256260-249429-Mugshot-1.jpg",
+          "booking": "Bkg #256260"
+        }
+      },
+      {
+        "case": "Bkg #256259",
+        "defendant": "Daniel Tyler Morris, 28",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026 20:19",
+        "charges": "Possession of dangerous drugs; drug paraphernalia, first offence; unlawful hemp products",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-562397-256259-249418-Mugshot-1.jpg",
+          "booking": "Bkg #256259"
+        }
+      },
+      {
+        "case": "Bkg #256258",
+        "defendant": "Jason Duane Davis, 34",
+        "agency": "Robertsdale PD",
+        "date": "2026-12-19",
+        "arrest": "12/19/2026 00:34",
+        "charges": "Methamphetamine possession; drug paraphernalia, first offence",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-432174-256258-249422-Mugshot-1.jpg",
+          "booking": "Bkg #256258"
+        }
+      },
+      {
+        "case": "Bkg #256257",
+        "defendant": "Jarred Alexander Jackson, 19",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026 21:30",
+        "charges": "Possession of marijuana, second degree",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-561703-256257-249426-Mugshot-1.jpg",
+          "booking": "Bkg #256257"
+        }
+      },
+      {
+        "case": "Bkg #256256",
+        "defendant": "Roy E. Littleton, 59",
+        "agency": "Orange Beach PD",
+        "date": "2026-12-19",
+        "arrest": "12/18/2026 11:07",
+        "charges": "Methamphetamine possession; drug paraphernalia, second offence",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-577998-256256-249424-Mugshot-1.jpg",
+          "booking": "Bkg #256256"
+        }
+      },
+      {
+        "case": "Bkg #256255",
+        "defendant": "Rosa Marie Mack, 64",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-19",
+        "arrest": "12/19/2026 01:30",
+        "charges": "Harassment, family; possession of dangerous drugs; promoting prison contraband (drugs)",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-573961-256255-249420-Mugshot-1.jpg",
+          "booking": "Bkg #256255"
+        }
+      },
+      {
+        "case": "Bkg #256254",
+        "defendant": "Keairra Jamesha Marcia Mason, 29",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-19",
+        "arrest": "12/19/2026 09:31",
+        "charges": "Failure to appear/comply/pay (five counts)",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-128432-256254-249416-Mugshot-1.jpg",
+          "booking": "Bkg #256254"
+        }
+      },
+      {
+        "case": "Bkg #256253",
+        "defendant": "Barsha Khandker Martin, 40",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-19",
+        "arrest": "12/19/2026 00:00",
+        "charges": "Driving under the influence (alcohol)",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-373723-256253-249414-Mugshot-1.jpg",
+          "booking": "Bkg #256253"
+        }
+      },
+      {
         "case": "Bkg #256252",
         "defendant": "Kevin Eugene Willis, 34",
         "agency": "Baldwin County Sheriff",
@@ -995,7 +1264,7 @@
         "date": "2026-12-19",
         "arrest": "12/18/2026 23:45",
         "charges": "Alias writ of arrest (two counts)",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-559728-256251-249409-Mugshot-1.jpg",
           "booking": "Bkg #256251"
@@ -1424,7 +1693,7 @@
         "date": "2026-12-17",
         "arrest": "12/17/2026 12:56",
         "charges": "Failure to Appear Traffic (4 counts)",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-574472-256204-249309-Mugshot-1.jpg",
           "booking": "Bkg #256204"
@@ -1483,7 +1752,7 @@
         }
       }
     ],
-    "list_note": "Bookings at the Baldwin County jail with an admit date of Dec. 17–19, newest first, as booked by the arresting agency; roster read early Saturday, Dec. 19. Charges are booked charges, not filed charges. U.S. Marshals federal-inmate bookings are federal holds. Five bookings from Dec. 17–18 not in Friday evening’s list are added (Bkg #256229, #256236, #256241, #256247, #256249); one Dec. 17 Daphne police booking is not listed, as in earlier editions. Immigration detainers are not listed, and three records showing no agency or charges (two Dec. 17, one Dec. 18) are not listed; Lakeisha Michelle Chestnut’s Dec. 18 record shows a charge but no arresting agency. The weekly count by agency (Dec. 7–13) excludes 49 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
+    "list_note": "Bookings at the Baldwin County jail with an admit date of Dec. 17–19, newest first, as booked by the arresting agency; roster re-read Saturday evening, Dec. 19. Charges are booked charges, not filed charges. U.S. Marshals federal-inmate bookings are federal holds. Twelve Dec. 19 bookings posted since the morning read are added (Bkg #256253–256262, #256270, #256271). A Dec. 19 Foley police booking on eluding and DUI charges that also carries an immigration hold is counted but not named. Shaqona L. Byrd’s Dec. 19 booking carries an arrest stamp of Dec. 12, as printed. One Dec. 17 Daphne police booking is not listed, as in earlier editions. Immigration detainers are not listed, and three records showing no agency or charges (two Dec. 17, one Dec. 18) are not listed; Lakeisha Michelle Chestnut’s Dec. 18 record shows a charge but no arresting agency. The weekly count by agency (Dec. 7–13) excludes 49 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
   },
   "entries": [
     {
@@ -1515,6 +1784,99 @@
         "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-572101-256252-249412-Mugshot-1.jpg",
         "booking": "Bkg #256252"
       }
+    },
+    {
+      "id": "cook-child-pornography-dec18",
+      "date": "2026-12-18",
+      "time": "13:29",
+      "place": "Daphne",
+      "agency": "Daphne Police",
+      "category": "violent",
+      "severity": "other",
+      "cases": [
+        "Bkg #256260"
+      ],
+      "title": "Child pornography arrest, Daphne: Cleveland Cook",
+      "body": [
+        "Daphne police booked Cleveland Cook, 39, into the county jail on four counts of possession of child pornography, the jail roster shows. The record carries an arrest stamp of 1:29 p.m. Friday, Dec. 18, and a booking date of Saturday, Dec. 19; he was in custody Saturday evening. Daphne police had not posted a release about the new charges, and the arrest did not appear on the department’s own arrest log, when checked Saturday evening.",
+        "Daphne police arrested Cook earlier this month on two counts of sexual abuse of a child under 12, FOX10 News reported Dec. 10; that case is listed under Open cases. Possession of child pornography is a charge of knowingly possessing sexual images of children. These are booked charges, not filed charges."
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        },
+        {
+          "label": "FOX10 News, Dec. 10",
+          "url": "https://www.fox10tv.com/2026/12/10/baldwin-county-man-arrested-2-counts-sexual-abuse-child/"
+        }
+      ],
+      "photo": {
+        "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-577894-256260-249429-Mugshot-1.jpg",
+        "booking": "Bkg #256260"
+      }
+    },
+    {
+      "id": "stocks-elder-exploitation-dec19",
+      "date": "2026-12-19",
+      "time": "08:00",
+      "place": "Baldwin County",
+      "agency": "Baldwin County Sheriff",
+      "category": "property",
+      "severity": "other",
+      "cases": [
+        "Bkg #256270"
+      ],
+      "title": "Elder financial exploitation arrest: James David Stocks Jr.",
+      "body": [
+        "Sheriff’s deputies booked James David Stocks Jr., 38, into the county jail on Saturday, Dec. 19, with an arrest stamp of 8 a.m., the jail roster shows; he was in custody Saturday evening. The sheriff’s office had posted no release about the arrest as of Saturday evening.",
+        "He was booked on a charge of first-degree financial exploitation of the elderly — taking or misusing an older person’s money or property. This is a booked charge, not a filed charge."
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        }
+      ],
+      "photo": {
+        "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-560689-256270-249447-Mugshot-1.jpg",
+        "booking": "Bkg #256270"
+      }
+    },
+    {
+      "id": "arrests-dec19-other",
+      "date": "2026-12-19",
+      "place": "Baldwin County",
+      "agency": "Baldwin County Sheriff; Orange Beach, Robertsdale and Bay Minette police",
+      "category": "drug",
+      "severity": "other",
+      "cases": [
+        "Bkg #256253",
+        "Bkg #256254",
+        "Bkg #256255",
+        "Bkg #256256",
+        "Bkg #256257",
+        "Bkg #256258",
+        "Bkg #256259",
+        "Bkg #256261",
+        "Bkg #256262",
+        "Bkg #256271"
+      ],
+      "title": "Other Dec. 19 bookings: drugs, eluding, DUI and warrants",
+      "body": [
+        "Orange Beach police booked James Lee Parlegreco, 59, and Roy E. Littleton, 59, on methamphetamine possession and drug paraphernalia charges, both with an arrest stamp of 11:07 a.m. Dec. 18, and Robertsdale police booked Jason Duane Davis, 34, on the same two charges early Saturday, the jail roster shows. Sheriff’s deputies booked Daniel Tyler Morris, 28, on charges of possessing dangerous drugs, drug paraphernalia and unlawful hemp products, and Jarred Alexander Jackson, 19, on a second-degree marijuana possession charge. All five were released Saturday.",
+        "Deputies booked Rosa Marie Mack, 64, on charges of harassment of a family member, possessing dangerous drugs and promoting prison contraband — bringing drugs into a jail; Jamylan D. Edwards, 19, on a charge of attempting to elude police; and Shaqona L. Byrd, 38, on a family harassment charge, with an arrest stamp of Dec. 12. All three were in custody Saturday evening.",
+        "Bay Minette police booked Barsha Khandker Martin, 40, on a DUI charge and Keairra Jamesha Marcia Mason, 29, on five failure-to-appear warrants; both were released. A Foley police booking on eluding and DUI charges that also carries an immigration hold is counted in the jail figures but not named. These are booked charges, not filed charges."
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        }
+      ]
     },
     {
       "id": "late-bookings-dec17-19",
@@ -2053,6 +2415,24 @@
           "when": "12/19 22:43 (as posted)",
           "offense": "Possession of Marijuana",
           "where": "20000 block of State Hwy 181 (Chevron), Daphne"
+        },
+        {
+          "name": "Elijah Joe Loftin",
+          "when": "12/19 17:45",
+          "offense": "Domestic Violence Reckless Endangerment",
+          "where": "6000 block of US Hwy 90, Daphne"
+        },
+        {
+          "name": "Jaquell Tyreon Davis",
+          "when": "12/19 08:44",
+          "offense": "Alias Writ of Arrest",
+          "where": "1000 block of US Hwy 98 (Daphne City Jail), Daphne"
+        },
+        {
+          "name": "Robert Joseph Davies",
+          "when": "12/19 02:25",
+          "offense": "Driving Under the Influence (Alcohol)",
+          "where": "US Hwy XX at Walmart Dr., Daphne"
         },
         {
           "name": "Clifford Wesley McMurray",
@@ -3109,6 +3489,15 @@
   ],
   "open_cases": [
     {
+      "case": "Bkg #256270",
+      "defendant": "James David Stocks Jr.",
+      "level": "Booked (arrest-grade)",
+      "charges": "Financial exploitation of the elderly, first degree, as booked by the sheriff’s office Dec. 19. In custody Saturday evening. Worth a paid court look-up.",
+      "next": "Not known",
+      "agency": "Baldwin County Sheriff",
+      "last_docket": "2026-12-19"
+    },
+    {
       "case": "Bkg #256252",
       "defendant": "Kevin Eugene Willis",
       "level": "Booked (arrest-grade)",
@@ -3175,7 +3564,7 @@
       "case": "Bkg #256041",
       "defendant": "Cleveland Cook",
       "level": "Booked (arrest-grade)",
-      "charges": "Sexual abuse of a child under 12 (two counts). Arrested by Daphne police, per the department’s release; roster lists the sheriff’s office. Marked released on the roster by Monday evening, Dec. 14. Worth a paid court look-up.",
+      "charges": "Sexual abuse of a child under 12 (two counts). Arrested by Daphne police, per the department’s release; roster lists the sheriff’s office. Marked released on the roster by Monday evening, Dec. 14. Worth a paid court look-up. Booked again Dec. 19 by Daphne police (Bkg #256260) on four counts of possession of child pornography; in custody Saturday evening.",
       "next": "Not known",
       "agency": "Daphne Police",
       "last_docket": "2026-12-19"
@@ -3843,67 +4232,67 @@
       "name": "BCSO jail roster",
       "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL",
       "status": "read",
-      "note": "Read early Saturday, Dec. 19 (about 4:45 a.m.), in Claude in Chrome. Last 24 Hour Admits: 2 records (both Dec. 19). Last 7 Days Admits: 155 records (Dec. 12–19), all eight pages read and de-duplicated: 50 immigration detainers (4 on Dec. 18), 3 records with no agency or charges (two Dec. 17, one Dec. 18), and 102 other bookings. New since Friday evening: Bkg #256249, #256251, #256252; also added four Dec. 17–18 bookings not in Friday’s list (#256229, #256236, #256241, #256247); one Dec. 17 Daphne police booking left unlisted, as in earlier editions. Booking photos collected for all seven added bookings; none showed NoMugshot. Two Dec. 16 immigration-charge bookings (#256182, #256184) are counted with immigration holds and not listed. Release status updated from the 7-day list."
+      "note": "Re-read Saturday evening, Dec. 19, in Claude in Chrome. Last 24 Hour Admits: 0 records (“No admissions in the last 24 hours”), although the 7-day list shows Dec. 19 admits — the 24-hour button again did not count them. Last 7 Days Admits: 175 records (Dec. 12–19), all nine pages read and de-duplicated by booking number: 58 immigration detainers plus three immigration-charge bookings under the sheriff’s agency (counted with immigration holds, not listed). 13 new non-immigration Dec. 19 bookings since the morning read: 12 listed (Bkg #256253–256262, #256270, #256271) and one Foley police booking with an immigration hold counted but not named (#256269). Release status updated: #256204 and #256251 released Dec. 19. Booking photos collected for 11 of the 12 listed; Bkg #256271 shows NoMugshot. Morning read (about 4:45 a.m.): 2 in 24 hours, 155 in 7 days."
     },
     {
       "name": "Daphne PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=DaphnePDAL",
       "status": "read",
-      "note": "Dec. 16–19 searched early Saturday: 20 rows; 7 new since Friday evening (Dec. 18, 12:34 p.m., through one row stamped Dec. 19, 10:43 p.m. — a time still in the future when read; shown as posted). The two late-Dec. 16 receiving-stolen-property rows (Kelly Marie Lowe and one other person) appear again."
+      "note": "Dec. 17–19 searched Saturday evening: 17 rows; 3 new since the morning read (Dec. 19, 2:25 a.m., 8:44 a.m. and 5:45 p.m.). The row stamped Dec. 19, 10:43 p.m. is still shown as posted. Cleveland Cook’s Dec. 18 Daphne police arrest on the county roster does not appear in this log."
     },
     {
       "name": "Fairhope PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=FairhopePDAL",
       "status": "read",
-      "note": "Dec. 14–19 searched early Saturday: 5 rows, nothing new (newest Dec. 15, 5:11 p.m.)."
+      "note": "Dec. 14–19 searched Saturday evening: 5 rows, nothing new (newest Dec. 15, 5:11 p.m.)."
     },
     {
       "name": "BCSO Facebook",
       "url": "https://www.facebook.com/SheriffOfBaldwin",
       "status": "read",
-      "note": "Read early Saturday: newest post still the Dec. 18, 5:01 a.m. boat-launch towing notice — not a crime item."
+      "note": "Read Saturday evening: newest post still the Dec. 18, 5:01 a.m. boat-launch towing notice — not a crime item."
     },
     {
       "name": "Baldwin County DA Facebook",
       "url": "https://www.facebook.com/baldwincountydaoffice",
       "status": "read",
-      "note": "Read early Saturday: newest post still Dec. 16 (Smith-Bracy sentence)."
+      "note": "Read Saturday evening: newest post still Dec. 16 (Smith-Bracy sentence)."
     },
     {
       "name": "Daphne PD Facebook",
       "url": "https://www.facebook.com/DaphnePoliceDept",
       "status": "not reached",
-      "note": "Not read this run."
+      "note": "Not read Saturday evening."
     },
     {
       "name": "U.S. Attorney, S.D. Alabama",
       "url": "https://www.justice.gov/usao-sdal/pr",
       "status": "read",
-      "note": "Index read early Saturday: newest releases still the two Dec. 17 items (Snyder sentence, an entry; Theodore machine-gun case, out of area). No release yet on the Dec. 18 Walsh sentence."
+      "note": "Index read Saturday evening: newest releases still the two Dec. 17 items (Snyder sentence, an entry; Theodore machine-gun case, out of area). No release yet on the Dec. 18 Walsh sentence."
     },
     {
       "name": "ALEA press releases",
       "url": "https://www.alea.gov/press-releases",
       "status": "read",
-      "note": "Read early Saturday; newest release still the Dec. 8 work-zone notice."
+      "note": "Read Saturday evening; newest release still the Dec. 8 work-zone notice."
     },
     {
       "name": "Alabama Attorney General",
       "url": "https://www.alabamaag.gov/news/",
       "status": "read",
-      "note": "Index read early Saturday: newest release still the Dec. 18 Mobile County appeals ruling — out of area."
+      "note": "Index read Saturday evening: newest release still the Dec. 18 Mobile County appeals ruling — out of area."
     },
     {
       "name": "FOX10 Baldwin County",
       "url": "https://www.fox10tv.com/news/baldwin-county/",
       "status": "read",
-      "note": "Index read early Saturday: two Dec. 19 items (a Jeopardy! winner, an Orange Beach fundraiser), not crime. The Dec. 17 report that Foley police arrested two juveniles after vehicle break-ins, missed on Dec. 17–18, is added to the Foley entry."
+      "note": "Index read Saturday evening: no new items since the morning read (newest two Dec. 19 items are not crime). Its Dec. 10 report on Cleveland Cook’s earlier arrest is cited in the Cook entry."
     },
     {
       "name": "WKRG Baldwin County",
       "url": "https://www.wkrg.com/baldwin-county/",
       "status": "read",
-      "note": "Index read early Saturday: no new Baldwin crime items since Dec. 18 (U.S. 90 crash, no charges). The Dec. 17 Foley juvenile-arrests report is cited in the Foley entry."
+      "note": "Not re-read Saturday evening. Index read early Saturday: no new Baldwin crime items since Dec. 18 (U.S. 90 crash, no charges). The Dec. 17 Foley juvenile-arrests report is cited in the Foley entry."
     },
     {
       "name": "NBC 15 / WPMI",
