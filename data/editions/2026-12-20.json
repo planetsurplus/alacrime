@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "compiled": "2026-12-20T04:55:00-06:00",
+  "compiled": "2026-12-20T18:10:00-06:00",
   "window": "Dec. 17–20, 2026",
-  "summary": "Sheriff’s deputies booked a 38-year-old man on a first-degree theft of property charge on Saturday, Dec. 19, and Bay Minette police booked a 55-year-old woman on two failure-to-appear warrants Saturday night. No new bookings had posted for Sunday, Dec. 20, as of early Sunday; Daphne police continue to hold a man booked this week on four child pornography counts.",
+  "summary": "Bay Minette police say a man fleeing a report of gunfire late Saturday, Dec. 19, struck an officer with a car and carried him on the hood for more than half a mile; the officer was treated for minor injuries and the driver has not been identified. Sheriff’s deputies booked two men on Sunday, Dec. 20, one on a DUI charge, and Bay Minette police booked a 57-year-old man on methamphetamine and warrant charges; Daphne police continue to hold a man booked this week on four child pornography counts.",
   "commentary": null,
   "filings": {
     "window": "Dec. 7–13",
@@ -74,6 +74,33 @@
     ],
     "new": [
       {
+        "case": "Bkg #256274",
+        "defendant": "Derrick Dejuan Smith, 47",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-20",
+        "arrest": "12/19/2026 13:30",
+        "charges": "Failure to appear",
+        "released": false
+      },
+      {
+        "case": "Bkg #256275",
+        "defendant": "Brian Taylor Thornton, 23",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-20",
+        "arrest": "12/19/2026 23:40",
+        "charges": "Driving under the influence (alcohol)",
+        "released": true
+      },
+      {
+        "case": "Bkg #256272",
+        "defendant": "Robert Donald Turner, 57",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-19",
+        "arrest": "12/20/2026 06:38",
+        "charges": "Methamphetamine possession; drug paraphernalia, first offence; failure to appear (three counts)",
+        "released": false
+      },
+      {
         "case": "Bkg #256268",
         "defendant": "Timothy Shane Lazzari, 38",
         "agency": "Baldwin County Sheriff",
@@ -107,7 +134,7 @@
         "date": "2026-12-19",
         "arrest": "12/19/2026 08:00",
         "charges": "Financial exploitation of the elderly, first degree",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256269",
@@ -242,7 +269,7 @@
         "date": "2026-12-18",
         "arrest": "12/18/2026 17:00",
         "charges": "Order of commitment",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256247",
@@ -1111,6 +1138,45 @@
     ],
     "new_list": [
       {
+        "case": "Bkg #256274",
+        "defendant": "Derrick Dejuan Smith, 47",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-20",
+        "arrest": "12/19/2026 13:30",
+        "charges": "Failure to appear",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-289951-256274-249470-Mugshot-1.jpg",
+          "booking": "Bkg #256274"
+        }
+      },
+      {
+        "case": "Bkg #256275",
+        "defendant": "Brian Taylor Thornton, 23",
+        "agency": "Baldwin County Sheriff",
+        "date": "2026-12-20",
+        "arrest": "12/19/2026 23:40",
+        "charges": "Driving under the influence (alcohol)",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-578007-256275-249468-Mugshot-1.jpg",
+          "booking": "Bkg #256275"
+        }
+      },
+      {
+        "case": "Bkg #256272",
+        "defendant": "Robert Donald Turner, 57",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-19",
+        "arrest": "12/20/2026 06:38",
+        "charges": "Methamphetamine possession; drug paraphernalia, first offence; failure to appear (three counts)",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-304478-256272-249464-Mugshot-1.jpg",
+          "booking": "Bkg #256272"
+        }
+      },
+      {
         "case": "Bkg #256268",
         "defendant": "Timothy Shane Lazzari, 38",
         "agency": "Baldwin County Sheriff",
@@ -1152,7 +1218,7 @@
         "date": "2026-12-19",
         "arrest": "12/19/2026 08:00",
         "charges": "Financial exploitation of the elderly, first degree",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-560689-256270-249447-Mugshot-1.jpg",
           "booking": "Bkg #256270"
@@ -1334,7 +1400,7 @@
         "date": "2026-12-18",
         "arrest": "12/18/2026 17:00",
         "charges": "Order of commitment",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-473405-256248-249397-Mugshot-1.jpg",
           "booking": "Bkg #256248"
@@ -1796,9 +1862,57 @@
         }
       }
     ],
-    "list_note": "Bookings at the Baldwin County jail with an admit date of Dec. 17–19, newest first, as booked by the arresting agency; roster re-read early Sunday, Dec. 20, when no Dec. 20 admissions had posted. Charges are booked charges, not filed charges. U.S. Marshals federal-inmate bookings are federal holds. Two Dec. 19 bookings first seen this run are added (Bkg #256268, #256273). A Dec. 19 Foley police booking on eluding and DUI charges that also carries an immigration hold is counted but not named. Shaqona L. Byrd’s Dec. 19 booking carries an arrest stamp of Dec. 12, as printed. One Dec. 17 Daphne police booking is not listed, as in earlier editions. Immigration detainers are not listed, and three records showing no agency or charges are not listed; Lakeisha Michelle Chestnut’s Dec. 18 record shows a charge but no arresting agency. The weekly count by agency (Dec. 7–13) excludes 49 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
+    "list_note": "Bookings at the Baldwin County jail with an admit date of Dec. 17–20, newest first, as booked by the arresting agency; roster re-read Sunday evening, Dec. 20. Charges are booked charges, not filed charges. U.S. Marshals federal-inmate bookings are federal holds. Three bookings first seen this evening are added (Bkg #256272, #256274, #256275); Robert Donald Turner’s Dec. 19 booking carries an arrest stamp of Dec. 20, as printed. A Dec. 19 Foley police booking on eluding and DUI charges that also carries an immigration hold is counted but not named. Shaqona L. Byrd’s Dec. 19 booking carries an arrest stamp of Dec. 12, as printed. One Dec. 17 Daphne police booking is not listed, as in earlier editions. Immigration detainers are not listed, and records showing no agency or charges are not listed (11 such records dated Dec. 20 and two dated Dec. 17); Lakeisha Michelle Chestnut’s Dec. 18 record shows a charge but no arresting agency. The weekly count by agency (Dec. 7–13) excludes 49 immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
   },
   "entries": [
+    {
+      "id": "bay-minette-officer-struck-dec19",
+      "date": "2026-12-19",
+      "time": "22:30",
+      "place": "Bay Minette",
+      "agency": "Bay Minette Police",
+      "category": "violent",
+      "severity": "other",
+      "cases": [],
+      "title": "Officer struck by fleeing vehicle: Bay Minette",
+      "body": [
+        "Bay Minette police say officers began getting reports of gunfire in the 1200 block of Pecan Street at about 10:30 p.m. on Saturday, Dec. 19, and nearby units heard what sounded like several rounds of small-arms fire. Officers found a crowd in the street, and one man ran, the department said.",
+        "According to the department, an officer chased the man to a parked vehicle; the man started it and sped away, striking the officer, who landed on the hood and held on as the vehicle carried him about half to three-quarters of a mile before the driver stopped and ran again. The officer was treated at North Baldwin Infirmary for minor injuries and released, police said.",
+        "Police said the investigation into the driver’s identity is ongoing. No arrest had been announced as of Sunday evening."
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "FOX10 News, Dec. 20",
+          "url": "https://www.fox10tv.com/2026/12/20/bay-minette-police-officer-injured-struck-carried-by-vehicle/"
+        }
+      ]
+    },
+    {
+      "id": "evening-bookings-dec19-20",
+      "date": "2026-12-20",
+      "place": "Baldwin County",
+      "agency": "Baldwin County Sheriff; Bay Minette police",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "Bkg #256272",
+        "Bkg #256274",
+        "Bkg #256275"
+      ],
+      "title": "Bookings Dec. 19–20: drugs, DUI and warrants",
+      "body": [
+        "Bay Minette police booked Robert Donald Turner, 57, on charges of methamphetamine possession and drug paraphernalia, first offence, and on three failure-to-appear warrants, the jail roster shows. The roster gives a booking date of Saturday, Dec. 19, and an arrest stamp of 6:38 a.m. Sunday, Dec. 20, as printed. He was in custody Sunday evening.",
+        "Sheriff’s deputies booked Brian Taylor Thornton, 23, on Sunday, Dec. 20, on a charge of driving under the influence of alcohol, with an arrest stamp of 11:40 p.m. Saturday; he was released Sunday. Deputies also booked Derrick Dejuan Smith, 47, on Sunday on a failure-to-appear warrant — a warrant for missing a court date — with an arrest stamp of 1:30 p.m. Saturday; he was in custody Sunday evening. These are booked charges, not filed charges."
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        }
+      ]
+    },
     {
       "id": "willis-domestic-strangulation-dec19",
       "date": "2026-12-18",
@@ -1874,7 +1988,7 @@
       ],
       "title": "Elder financial exploitation arrest: James David Stocks Jr.",
       "body": [
-        "Sheriff’s deputies booked James David Stocks Jr., 38, into the county jail on Saturday, Dec. 19, with an arrest stamp of 8 a.m., the jail roster shows; he was in custody Saturday evening. The sheriff’s office had posted no release about the arrest as of Saturday evening.",
+        "Sheriff’s deputies booked James David Stocks Jr., 38, into the county jail on Saturday, Dec. 19, with an arrest stamp of 8 a.m., the jail roster shows. The roster lists him as released, with a release date of Dec. 19. The sheriff’s office had posted no release about the arrest as of Sunday evening.",
         "He was booked on a charge of first-degree financial exploitation of the elderly — taking or misusing an older person’s money or property. This is a booked charge, not a filed charge."
       ],
       "tags": [],
@@ -2287,6 +2401,12 @@
       "agency": "Daphne Police",
       "window": "Nov. 15–Dec. 20",
       "rows": [
+        {
+          "name": "Ashley Dornichia Knight",
+          "when": "12/20 01:18",
+          "offense": "Alias Writ of Arrest",
+          "where": "1000 block of US Hwy 98 (Daphne City Jail), Daphne"
+        },
         {
           "name": "Jaden Noel Thomas",
           "when": "12/19 22:43 (as posted)",
@@ -3408,7 +3528,7 @@
       "case": "Bkg #256270",
       "defendant": "James David Stocks Jr.",
       "level": "Booked (arrest-grade)",
-      "charges": "Financial exploitation of the elderly, first degree, as booked by the sheriff’s office Dec. 19. In custody Saturday evening. Worth a paid court look-up.",
+      "charges": "Financial exploitation of the elderly, first degree, as booked by the sheriff’s office Dec. 19. Released Dec. 19, the roster shows. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
       "last_docket": "2026-12-20"
@@ -4148,67 +4268,67 @@
       "name": "BCSO jail roster",
       "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL",
       "status": "read",
-      "note": "Read early Sunday, Dec. 20, in Claude in Chrome. Last 24 Hour Admits: 0 records (“No admissions in the last 24 hours”), although the date-range search shows Dec. 19 admits as late as 8:30 p.m. Admits by Date Range Dec. 17–20: 50 records (none dated Dec. 20), 11 of them immigration detainers. Two Dec. 19 bookings not in the previous edition are added (Bkg #256268, #256273); both had photos."
+      "note": "Re-read Sunday evening, Dec. 20, in Claude in Chrome. Last 24 Hour Admits returned a blank result with no count, so the day was read from Last 7 Days Admits: 169 records over nine pages (Dec. 13–20), 64 of them immigration detainers. 13 records carry a Dec. 20 admit date: two listable bookings (Bkg #256274, #256275) and 11 records showing no agency or charges, which are not listed. One Dec. 19 Bay Minette police booking first seen this evening is added (Bkg #256272). Two status changes: Bkg #256270 (release date Dec. 19) and Bkg #256248 (released Dec. 20). All three new bookings had photos."
     },
     {
       "name": "Daphne PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=DaphnePDAL",
       "status": "read",
-      "note": "Dec. 18–20 searched early Sunday: 11 rows, nothing new since the previous edition (newest Dec. 19, 10:43 p.m.). One Dec. 19 row shows no offence and is not listed."
+      "note": "Dec. 18–20 searched Sunday evening: 9 rows; one new (Dec. 20, 1:18 a.m., alias writ). Two Dec. 19 rows listed in the morning edition (Loftin, Davis) no longer appear in the log’s Dec. 18–20 results; they are kept here as first read."
     },
     {
       "name": "Fairhope PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=FairhopePDAL",
       "status": "read",
-      "note": "Dec. 14–20 searched early Sunday: 11 rows; 6 new, all Dec. 19. Five are listed; one minor-in-possession-of-alcohol row is not listed because the log gives no ages."
+      "note": "Dec. 17–20 searched Sunday evening: 6 rows, all Dec. 19, nothing new since the morning edition. One minor-in-possession-of-alcohol row is not listed because the log gives no ages."
     },
     {
       "name": "BCSO Facebook",
       "url": "https://www.facebook.com/SheriffOfBaldwin",
       "status": "read",
-      "note": "Read early Sunday: newest post still the Dec. 18, 5:01 a.m. boat-launch towing notice — not a crime item."
+      "note": "Read Sunday evening: one new post (Dec. 20, 7 a.m., a “60 Seconds” video series with the sheriff) — not a crime item. Newest release still the Dec. 18 boat-launch towing notice."
     },
     {
       "name": "Baldwin County DA Facebook",
       "url": "https://www.facebook.com/baldwincountydaoffice",
       "status": "read",
-      "note": "Read early Sunday: newest post still Dec. 16 (Smith-Bracy sentence)."
+      "note": "Read Sunday evening: newest post still Dec. 16 (Smith-Bracy sentence)."
     },
     {
       "name": "Daphne PD Facebook",
       "url": "https://www.facebook.com/DaphnePoliceDept",
       "status": "read",
-      "note": "Read early Sunday: newest post Dec. 18, a community post — not a crime item."
+      "note": "Not re-read this evening; morning note: newest post Dec. 18, a community post — not a crime item."
     },
     {
       "name": "U.S. Attorney, S.D. Alabama",
       "url": "https://www.justice.gov/usao-sdal/pr",
       "status": "read",
-      "note": "Index read early Sunday: newest releases still the two Dec. 17 items (Snyder sentence, an entry; Theodore machine-gun case, out of area)."
+      "note": "Index read Sunday evening: newest releases still the two Dec. 17 items (Snyder sentence, an entry; Theodore machine-gun case, out of area)."
     },
     {
       "name": "ALEA press releases",
       "url": "https://www.alea.gov/press-releases",
       "status": "read",
-      "note": "Read early Sunday; newest release still the Dec. 8 work-zone notice."
+      "note": "Read Sunday evening; newest release still the Dec. 8 work-zone notice."
     },
     {
       "name": "Alabama Attorney General",
       "url": "https://www.alabamaag.gov/news/",
       "status": "read",
-      "note": "Index read early Sunday: newest release still the Dec. 18 Mobile County appeals ruling — out of area."
+      "note": "Index read Sunday evening: newest release still the Dec. 18 Mobile County appeals ruling — out of area."
     },
     {
       "name": "FOX10 Baldwin County",
       "url": "https://www.fox10tv.com/news/baldwin-county/",
       "status": "read",
-      "note": "Index read early Sunday: no new crime items (newest Dec. 19 items are not crime; the Dec. 18 Walsh sentence is an entry)."
+      "note": "Index read Sunday evening: one new crime item, the Dec. 20 report of a Bay Minette officer struck by a fleeing vehicle (an entry)."
     },
     {
       "name": "WKRG Baldwin County",
       "url": "https://www.wkrg.com/baldwin-county/",
       "status": "read",
-      "note": "Index read early Sunday: no new Baldwin crime items (newest is the U.S. 90 crash reopening, no charges)."
+      "note": "Not re-read this evening; morning note: no new Baldwin crime items."
     },
     {
       "name": "NBC 15 / WPMI",
