@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "compiled": "2026-12-25T05:30:00-06:00",
+  "compiled": "2026-12-25T17:55:00-06:00",
   "window": "Dec. 22–25, 2026",
-  "summary": "Elberta police booked a woman on an interference-with-custody charge late Wednesday, and sheriff’s deputies booked a man on a family harassment charge Thursday evening, the county jail roster shows. No bookings dated Christmas Day had posted by early Friday.",
+  "summary": "Sheriff’s deputies booked a man on a felon-in-possession-of-a-firearm charge and a woman on a chemical endangerment of a child charge on Christmas morning, and Fairhope police booked a man on prison contraband and cocaine charges, the county jail roster shows. The roster listed five admissions in the 24 hours to Friday evening.",
   "commentary": null,
   "filings": {
     "window": "Dec. 14–20",
@@ -62,6 +62,51 @@
     ],
     "new": [
       {
+        "case": "Bkg #256366",
+        "defendant": "Jamarcus Keith Holmes, 47",
+        "agency": "Baldwin Co SO",
+        "date": "2026-12-25",
+        "arrest": "12/25/2026 09:00",
+        "charges": "Felon in possession of a firearm; buying or receiving stolen property; marijuana possession; drug paraphernalia, first offense",
+        "released": false
+      },
+      {
+        "case": "Bkg #256365",
+        "defendant": "Joseph Kelley Page, 25",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-25",
+        "arrest": "12/25/2026 10:55",
+        "charges": "Marijuana possession, second degree",
+        "released": true
+      },
+      {
+        "case": "Bkg #256364",
+        "defendant": "Gyana Dewberry, 25",
+        "agency": "Baldwin Co SO",
+        "date": "2026-12-25",
+        "arrest": "12/25/2026 09:00",
+        "charges": "Chemical endangerment of a child",
+        "released": false
+      },
+      {
+        "case": "Bkg #256363",
+        "defendant": "Robert Fishman, 34",
+        "agency": "Baldwin Co SO",
+        "date": "2026-12-25",
+        "arrest": "12/25/2026 09:14",
+        "charges": "Marijuana possession, second degree; drug paraphernalia, first offense",
+        "released": true
+      },
+      {
+        "case": "Bkg #256362",
+        "defendant": "Floyd Everett Holliman, 58",
+        "agency": "Fairhope PD",
+        "date": "2026-12-25",
+        "arrest": "12/25/2026 09:44",
+        "charges": "Promoting prison contraband (drugs); cocaine possession",
+        "released": false
+      },
+      {
         "case": "Bkg #256361",
         "defendant": "Garry Wayne Lively, 67",
         "agency": "Baldwin Co SO",
@@ -77,7 +122,7 @@
         "date": "2026-12-24",
         "arrest": "12/24/2026 14:01",
         "charges": "Failure to appear",
-        "released": false
+        "released": true
       },
       {
         "case": "Bkg #256359",
@@ -105,6 +150,15 @@
         "arrest": "",
         "charges": "Not listed on roster",
         "released": true
+      },
+      {
+        "case": "Bkg #256356",
+        "defendant": "Kaeleigh Loren-Meshell Torrey, 19",
+        "agency": "Baldwin Co SO",
+        "date": "2026-12-24",
+        "arrest": "12/23/2026 21:44",
+        "charges": "Possession of dangerous drugs; drug paraphernalia, first offense",
+        "released": false
       },
       {
         "case": "Bkg #256355",
@@ -207,6 +261,15 @@
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-430411-256340-249647-Mugshot-1.jpg",
           "booking": "Bkg #256340"
         }
+      },
+      {
+        "case": "Bkg #256339",
+        "defendant": "Forrester James Anderson, 19",
+        "agency": "State Troopers",
+        "date": "2026-12-23",
+        "arrest": "12/22/2026 09:07",
+        "charges": "Driving under the influence (alcohol)",
+        "released": true
       },
       {
         "case": "Bkg #256338",
@@ -1012,6 +1075,71 @@
     ],
     "new_list": [
       {
+        "case": "Bkg #256366",
+        "defendant": "Jamarcus Keith Holmes, 47",
+        "agency": "Baldwin Co SO",
+        "date": "2026-12-25",
+        "arrest": "12/25/2026 09:00",
+        "charges": "Felon in possession of a firearm; buying or receiving stolen property; marijuana possession; drug paraphernalia, first offense",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-578062-256366-249706-Mugshot-1.jpg",
+          "booking": "Bkg #256366"
+        }
+      },
+      {
+        "case": "Bkg #256365",
+        "defendant": "Joseph Kelley Page, 25",
+        "agency": "Bay Minette PD",
+        "date": "2026-12-25",
+        "arrest": "12/25/2026 10:55",
+        "charges": "Marijuana possession, second degree",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-578061-256365-249702-Mugshot-1.jpg",
+          "booking": "Bkg #256365"
+        }
+      },
+      {
+        "case": "Bkg #256364",
+        "defendant": "Gyana Dewberry, 25",
+        "agency": "Baldwin Co SO",
+        "date": "2026-12-25",
+        "arrest": "12/25/2026 09:00",
+        "charges": "Chemical endangerment of a child",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-578060-256364-249710-Mugshot-1.jpg",
+          "booking": "Bkg #256364"
+        }
+      },
+      {
+        "case": "Bkg #256363",
+        "defendant": "Robert Fishman, 34",
+        "agency": "Baldwin Co SO",
+        "date": "2026-12-25",
+        "arrest": "12/25/2026 09:14",
+        "charges": "Marijuana possession, second degree; drug paraphernalia, first offense",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-578059-256363-249695-Mugshot-1.jpg",
+          "booking": "Bkg #256363"
+        }
+      },
+      {
+        "case": "Bkg #256362",
+        "defendant": "Floyd Everett Holliman, 58",
+        "agency": "Fairhope PD",
+        "date": "2026-12-25",
+        "arrest": "12/25/2026 09:44",
+        "charges": "Promoting prison contraband (drugs); cocaine possession",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-256147-256362-249700-Mugshot-1.jpg",
+          "booking": "Bkg #256362"
+        }
+      },
+      {
         "case": "Bkg #256361",
         "defendant": "Garry Wayne Lively, 67",
         "agency": "Baldwin Co SO",
@@ -1031,7 +1159,7 @@
         "date": "2026-12-24",
         "arrest": "12/24/2026 14:01",
         "charges": "Failure to appear",
-        "released": false,
+        "released": true,
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-253555-256360-249688-Mugshot-1.jpg",
           "booking": "Bkg #256360"
@@ -1071,6 +1199,19 @@
         "arrest": "",
         "charges": "Not listed on roster",
         "released": true
+      },
+      {
+        "case": "Bkg #256356",
+        "defendant": "Kaeleigh Loren-Meshell Torrey, 19",
+        "agency": "Baldwin Co SO",
+        "date": "2026-12-24",
+        "arrest": "12/23/2026 21:44",
+        "charges": "Possession of dangerous drugs; drug paraphernalia, first offense",
+        "released": false,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-578058-256356-249690-Mugshot-1.jpg",
+          "booking": "Bkg #256356"
+        }
       },
       {
         "case": "Bkg #256355",
@@ -1200,6 +1341,19 @@
         "photo": {
           "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-430411-256340-249647-Mugshot-1.jpg",
           "booking": "Bkg #256340"
+        }
+      },
+      {
+        "case": "Bkg #256339",
+        "defendant": "Forrester James Anderson, 19",
+        "agency": "State Troopers",
+        "date": "2026-12-23",
+        "arrest": "12/22/2026 09:07",
+        "charges": "Driving under the influence (alcohol)",
+        "released": true,
+        "photo": {
+          "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-379433-256339-249641-Mugshot-1.jpg",
+          "booking": "Bkg #256339"
         }
       },
       {
@@ -1333,9 +1487,120 @@
         }
       }
     ],
-    "list_note": "Bookings at the Baldwin County jail with an admit date of Dec. 22–24, newest first, as booked by the arresting agency; roster read early Friday, Dec. 25 (Last 24 Hour Admits: 0, as printed; Last 7 Days Admits: 128; admits by date range Dec. 24–25: 9 records, none dated Dec. 25). Charges are booked charges, not filed charges. Two Dec. 24 bookings are added (Bkg #256355 and #256361). Two records listed in earlier editions (Bkg #256339 and #256356) no longer appear in the roster’s public lists and have been removed from this table. Bkg #256357 shows no agency or charges and is listed as not listed on roster. U.S. Marshals and other federal-inmate bookings are federal holds. Immigration detainers are counted in the roster figures but not listed. The weekly count by agency (Dec. 14–20) excludes immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
+    "list_note": "Bookings at the Baldwin County jail with an admit date of Dec. 22–25, newest first, as booked by the arresting agency; roster re-read Friday evening, Dec. 25 (Last 24 Hour Admits: 5; Last 7 Days Admits: 133, of them 45 immigration detainers). Charges are booked charges, not filed charges. Five Dec. 25 bookings are added. Two records removed from this table in the morning edition (Bkg #256339 and #256356) are back on the roster’s public lists and have been restored. Bkg #256357 shows no agency or charges and is listed as not listed on roster. U.S. Marshals and other federal-inmate bookings are federal holds. Immigration detainers are counted in the roster figures but not listed. The weekly count by agency (Dec. 14–20) excludes immigration detainers; Daphne, Fairhope and Foley police run their own city jails, so most of their arrests do not appear here."
   },
   "entries": [
+    {
+      "id": "holmes-felon-firearm-dec25",
+      "date": "2026-12-25",
+      "time": "09:00",
+      "place": "Baldwin County",
+      "agency": "Baldwin County Sheriff",
+      "category": "other",
+      "severity": "other",
+      "cases": [
+        "Bkg #256366"
+      ],
+      "title": "Felon-with-a-firearm arrest: Jamarcus Keith Holmes",
+      "body": [
+        "Sheriff’s deputies booked Jamarcus Keith Holmes, 47, into the county jail on Christmas Day, Friday, Dec. 25, with an arrest stamp of 9 a.m., the jail roster shows. The sheriff’s office had posted no public account of the arrest as of Friday evening.",
+        "He was booked on charges of being a felon in possession of a firearm — having a gun after a disqualifying conviction — buying or receiving stolen property, marijuana possession and first-offense drug paraphernalia. He was in custody Friday evening. These are booked charges, not filed charges."
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        }
+      ],
+      "photo": {
+        "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-578062-256366-249706-Mugshot-1.jpg",
+        "booking": "Bkg #256366"
+      }
+    },
+    {
+      "id": "dewberry-chemical-endangerment-dec25",
+      "date": "2026-12-25",
+      "time": "09:00",
+      "place": "Baldwin County",
+      "agency": "Baldwin County Sheriff",
+      "category": "violent",
+      "severity": "other",
+      "cases": [
+        "Bkg #256364"
+      ],
+      "title": "Chemical endangerment of a child arrest: Gyana Dewberry",
+      "body": [
+        "Sheriff’s deputies booked Gyana Dewberry, 25, into the county jail on Friday, Dec. 25, with an arrest stamp of 9 a.m., the jail roster shows. The sheriff’s office had posted no public account of the arrest as of Friday evening.",
+        "She was booked on a charge the roster lists as assault–child endangerment–chemical — exposing a child to a controlled substance or drug chemicals. She was in custody Friday evening. This is a booked charge, not a filed charge."
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        }
+      ],
+      "photo": {
+        "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-578060-256364-249710-Mugshot-1.jpg",
+        "booking": "Bkg #256364"
+      }
+    },
+    {
+      "id": "holliman-contraband-dec25",
+      "date": "2026-12-25",
+      "time": "09:44",
+      "place": "Fairhope",
+      "agency": "Fairhope Police",
+      "category": "drug",
+      "severity": "other",
+      "cases": [
+        "Bkg #256362"
+      ],
+      "title": "Prison contraband and cocaine booking, Fairhope: Floyd Everett Holliman",
+      "body": [
+        "Fairhope police booked Floyd Everett Holliman, 58, into the county jail on Friday, Dec. 25, with an arrest stamp of 9:44 a.m., the jail roster shows. Fairhope police’s own arrest log lists him arrested at 8:55 p.m. Wednesday, Dec. 23, on a charge of obstructing governmental operations near Woodmere Drive, and again on Thursday, Dec. 24, on a charge of second-degree promoting prison contraband in the 100 block of North Section Street.",
+        "At the county jail he was booked on charges of promoting prison contraband involving drugs — bringing drugs into a jail — and cocaine possession. He was in custody Friday evening. These are booked charges, not filed charges."
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        },
+        {
+          "label": "Fairhope PD arrest log",
+          "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=FairhopePDAL"
+        }
+      ],
+      "photo": {
+        "url": "https://ssmugshots.blob.core.windows.net/images/AL0050000-256147-256362-249700-Mugshot-1.jpg",
+        "booking": "Bkg #256362"
+      }
+    },
+    {
+      "id": "arrests-dec25-other",
+      "date": "2026-12-25",
+      "place": "Baldwin County",
+      "agency": "Baldwin County Sheriff",
+      "category": "drug",
+      "severity": "other",
+      "cases": [
+        "Bkg #256363",
+        "Bkg #256365"
+      ],
+      "title": "Other Dec. 25 bookings: marijuana charges",
+      "body": [
+        "Sheriff’s deputies booked Robert Fishman, 34, on charges of second-degree marijuana possession — possession for personal use — and first-offense drug paraphernalia, with an arrest stamp of 9:14 a.m. Friday, Dec. 25, and Bay Minette police booked Joseph Kelley Page, 25, on a second-degree marijuana possession charge at 10:55 a.m. Friday. Both were released the same day, the jail roster shows. These are booked charges, not filed charges."
+      ],
+      "tags": [],
+      "sources": [
+        {
+          "label": "BCSO jail roster",
+          "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL"
+        }
+      ]
+    },
     {
       "id": "lassetter-custody-dec23",
       "date": "2026-12-23",
@@ -1432,13 +1697,15 @@
       "cases": [
         "Bkg #256353",
         "Bkg #256354",
+        "Bkg #256356",
         "Bkg #256358",
         "Bkg #256360"
       ],
       "title": "Other Dec. 24 bookings: DUI, drugs, trespass and warrants",
       "body": [
         "Sheriff’s deputies booked James Phillip Schindler, 46, on a charge of driving under the influence of alcohol, with an arrest stamp of 9:47 p.m. Wednesday, Dec. 23, and Andres Aristizabal, 36, on charges of third-degree criminal trespass — entering or staying on property unlawfully — and possession of dangerous drugs, with an arrest stamp of 10:33 a.m. Wednesday. Both were booked Thursday, Dec. 24, and released the same day, the jail roster shows.",
-        "Deputies also booked Vicki Lee Lochrico, 44, on a probation revocation, with an arrest stamp of 5:07 p.m. Wednesday, and Grant Demarkus Harris, 32, on a failure-to-appear warrant — a warrant for missing a court date — at 2:01 p.m. Thursday. Both were in custody early Friday. These are booked charges, not filed charges."
+        "Kaeleigh Loren-Meshell Torrey, 19, was booked Thursday on charges of possession of dangerous drugs and first-offense drug paraphernalia, with an arrest stamp of 9:44 p.m. Wednesday. The roster lists the sheriff’s office as the arresting agency; Fairhope police’s arrest log shows Fairhope officers arrested her at that time at Greeno Road and Fairhope Avenue on a charge of unlawful possession of a controlled substance (THC oil). She was in custody Friday evening.",
+        "Deputies also booked Vicki Lee Lochrico, 44, on a probation revocation, with an arrest stamp of 5:07 p.m. Wednesday, and Grant Demarkus Harris, 32, on a failure-to-appear warrant — a warrant for missing a court date — at 2:01 p.m. Thursday. Lochrico was in custody Friday evening; the roster showed Harris released by Friday evening. These are booked charges, not filed charges."
       ],
       "tags": [],
       "sources": [
@@ -1571,12 +1838,14 @@
       "severity": "other",
       "cases": [
         "Bkg #256338",
+        "Bkg #256339",
         "Bkg #256341",
         "Bkg #256342",
         "Bkg #256352"
       ],
-      "title": "Other Dec. 23 bookings: drugs and failure-to-appear warrants",
+      "title": "Other Dec. 23 bookings: DUI, drugs and failure-to-appear warrants",
       "body": [
+        "State troopers booked Forrester James Anderson, 19, on Wednesday, Dec. 23, on a charge of driving under the influence of alcohol, with an arrest stamp of 9:07 a.m. Tuesday; he was released Wednesday, the jail roster shows.",
         "Sheriff’s deputies booked Logan Sawyer Hall, 28, on a felony failure-to-appear warrant — a warrant for missing a court date — with an arrest stamp of 1 p.m. Tuesday; he was released Wednesday. Deputies also booked April Lynn Hardy, 45, on a failure-to-appear warrant at 9:09 a.m. Wednesday; she was released Thursday. These are booked charges, not filed charges.",
         "Foley police booked Richard Anthony Omara, 52, on a charge of possession of dangerous drugs — possessing a controlled substance — with an arrest stamp of 4:48 a.m. Wednesday, and Bay Minette police booked Laura Elizabeth Brown, 26, on a second-degree marijuana possession charge — possession for personal use — at 9:42 p.m. Wednesday. Omara was in custody Thursday evening; Brown was released Thursday. These are booked charges, not filed charges."
       ],
@@ -3001,6 +3270,24 @@
   ],
   "open_cases": [
     {
+      "case": "Bkg #256366",
+      "defendant": "Jamarcus Keith Holmes",
+      "level": "Booked (arrest-grade)",
+      "charges": "Felon in possession of a firearm; buying or receiving stolen property; marijuana possession; drug paraphernalia. In custody Dec. 25. Worth a paid court look-up.",
+      "next": "Not known",
+      "agency": "Baldwin County Sheriff",
+      "last_docket": "2026-12-25"
+    },
+    {
+      "case": "Bkg #256364",
+      "defendant": "Gyana Dewberry",
+      "level": "Booked (arrest-grade)",
+      "charges": "Chemical endangerment of a child. In custody Dec. 25. Worth a paid court look-up.",
+      "next": "Not known",
+      "agency": "Baldwin County Sheriff",
+      "last_docket": "2026-12-25"
+    },
+    {
       "case": "Bkg #256355",
       "defendant": "Brittney Ann Lassetter",
       "level": "Booked (arrest-grade)",
@@ -3043,7 +3330,7 @@
       "charges": "Sexual exploitation of a minor (two counts); blind plea, mandatory minimum 15 years, per FOX10. Also faces state charges in Baldwin County.",
       "next": "Sentencing March 22, per FOX10",
       "agency": "U.S. Attorney, S.D. Alabama; Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256281",
@@ -3052,7 +3339,7 @@
       "charges": "Police say attempted murder of a police officer, reckless driving and fleeing police (Dec. 19 Bay Minette case, per FOX10); roster shows five failure-to-appear warrants only. In custody Dec. 22. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Bay Minette Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256306",
@@ -3061,7 +3348,7 @@
       "charges": "Domestic violence, strangulation, as booked by Foley police Dec. 21. In custody Dec. 22. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Foley Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256222",
@@ -3070,7 +3357,7 @@
       "charges": "Federal mail-dumping charges; pleaded not guilty Dec. 21; detained until March 22, per FOX10. Foley police misdemeanour charges of stalking, sexual misconduct and harassment.",
       "next": "Detention through March 22 (per FOX10)",
       "agency": "Foley Police; U.S. Postal Inspection Service",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256290",
@@ -3088,7 +3375,7 @@
       "charges": "Theft of property, first degree, as booked by the sheriff’s office Dec. 19. Released Dec. 19. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256270",
@@ -3097,7 +3384,7 @@
       "charges": "Financial exploitation of the elderly, first degree, as booked by the sheriff’s office Dec. 19. Released Dec. 19, the roster shows. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256252",
@@ -3106,7 +3393,7 @@
       "charges": "Domestic violence by strangulation; simple assault, family (two counts), as booked by the sheriff’s office Dec. 18–19. In custody early Saturday. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256240",
@@ -3115,7 +3402,7 @@
       "charges": "Manslaughter, as booked by the sheriff’s office Dec. 18. In custody early Saturday, Dec. 19. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256207",
@@ -3124,7 +3411,7 @@
       "charges": "First-degree sodomy; first-degree sexual abuse, as booked by the sheriff’s office Dec. 17. Roster shows him released the same day. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Baldwin County Circuit Court (per FOX10)",
@@ -3133,7 +3420,7 @@
       "charges": "Accused of recklessly causing a November 2025 fatal crash while driving under the influence of cocaine; charge not named in the report. Bond $75,000. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Not stated",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256171",
@@ -3142,7 +3429,7 @@
       "charges": "Murder, in the death of her 17-month-old child, per the sheriff’s office; roster lists capital murder (family). Roster showed her released Dec. 16. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256080",
@@ -3151,7 +3438,7 @@
       "charges": "Torture or willful abuse of a child, non-family (two counts); domestic violence by strangulation; attempting to elude police. Released Dec. 15, per the roster read Dec. 17. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Loxley Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256099",
@@ -3160,7 +3447,7 @@
       "charges": "Domestic violence, second and third degree; violation of a release order added on the roster Dec. 16. In custody (roster read Dec. 17). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256041",
@@ -3169,7 +3456,7 @@
       "charges": "Sexual abuse of a child under 12 (two counts). Arrested by Daphne police, per the department’s release; roster lists the sheriff’s office. Marked released on the roster by Monday evening, Dec. 14. Worth a paid court look-up. Booked again Dec. 19 by Daphne police (Bkg #256260) on four counts of possession of child pornography; in custody Saturday evening. Bond set at $100,000 on the pornography counts at a Dec. 21 first appearance, WKRG reported; in custody Dec. 24.",
       "next": "Not known",
       "agency": "Daphne Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256045",
@@ -3178,7 +3465,7 @@
       "charges": "Possession of child pornography (two counts); probation violation (three counts). In custody (roster read Dec. 15). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256059",
@@ -3187,7 +3474,7 @@
       "charges": "Aggravated assault on a police officer; methamphetamine and synthetic narcotic possession; failure to appear (two). In custody (roster read Dec. 15). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Bay Minette Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256042",
@@ -3196,7 +3483,7 @@
       "charges": "Chemical endangerment of a child. Released (roster read Dec. 13, evening). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Daphne Police / FBI",
@@ -3205,7 +3492,7 @@
       "charges": "First-degree robbery (two counts), Aug. 28 attempted robbery of Merchants and Marine Bank, Daphne. Held in Saline County, Kansas.",
       "next": "Extradition to Baldwin County",
       "agency": "Daphne Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256023",
@@ -3214,7 +3501,7 @@
       "charges": "Drug trafficking; marijuana possession. Marked released on the roster by Monday evening, Dec. 14. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #256011",
@@ -3223,7 +3510,7 @@
       "charges": "Aggravated assault, family. Released (roster read Dec. 12). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255997",
@@ -3232,7 +3519,7 @@
       "charges": "Making a terrorist threat, second degree. Released Dec. 9 (roster read Dec. 10). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "U.S. District Court, Mobile",
@@ -3241,7 +3528,7 @@
       "charges": "Sexual exploitation of a minor (three counts); blind plea, mandatory minimum 15 years, per FOX10. Husband Daniel Coon pleaded guilty Dec. 22 (see his card); both face state charges in Baldwin County.",
       "next": "Sentencing March 22, per FOX10",
       "agency": "U.S. Attorney, S.D. Alabama",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255917",
@@ -3250,7 +3537,7 @@
       "charges": "Criminal mischief, first, second and third degree; criminal trespass, second degree. Released (roster read Dec. 9) Dec. 4. Worth a paid court look-up. FOX10 reported Dec. 9 that Foley’s police chief issued a statement on the value of the cameras.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255955",
@@ -3259,7 +3546,7 @@
       "charges": "Financial exploitation of an elderly person, first degree. In custody (roster read Dec. 12). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255954",
@@ -3268,7 +3555,7 @@
       "charges": "Felon in possession of a firearm (the roster read Dec. 9 no longer lists the firearm-notification charge). Released (roster read Dec. 9). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Bay Minette Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255936",
@@ -3277,7 +3564,7 @@
       "charges": "Failure of an adult sex offender to register or comply with residence restrictions; sex-offender absconding. In custody (roster read Dec. 12). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255928",
@@ -3286,7 +3573,7 @@
       "charges": "Theft of firearms; felon in possession of a firearm; harassment, family; tampering with physical evidence; domestic violence, third degree. In custody (roster read Dec. 11). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255931",
@@ -3295,7 +3582,7 @@
       "charges": "Methamphetamine possession; synthetic narcotic possession; tampering with physical evidence; drug paraphernalia (the trafficking charge no longer appears on the roster read Dec. 6). Released (roster read Dec. 9). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255909",
@@ -3304,7 +3591,7 @@
       "charges": "Sodomy, first degree. In custody (roster read Dec. 11). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255902",
@@ -3313,7 +3600,7 @@
       "charges": "Methamphetamine sale or distribution. Released (roster read Dec. 9). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255882",
@@ -3322,7 +3609,7 @@
       "charges": "Identity theft; probation violation. In custody (roster read Dec. 9). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff (roster)",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255858",
@@ -3331,7 +3618,7 @@
       "charges": "Robbery of a business with a gun; drug paraphernalia; probation violation. In custody (roster read Dec. 9). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Alabama Pardons and Paroles (roster)",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255849",
@@ -3340,7 +3627,7 @@
       "charges": "Domestic violence, second degree; harassment, family; violation of a domestic violence protection order (2); failure to appear. In custody (roster read Dec. 2). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Fairhope Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255769",
@@ -3349,7 +3636,7 @@
       "charges": "Financial exploitation of an elderly person, first degree. Complaint alleges two cashier’s checks totaling $29,980 taken from an 83-year-old woman around Oct. 16, per FOX10 Dec. 1. Released Nov. 26, per FOX10. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Gulf Shores Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255836",
@@ -3358,7 +3645,7 @@
       "charges": "Violation of a release order (2); methamphetamine possession; drug paraphernalia; resisting arrest (roster read Dec. 5; the felony failure-to-appear charge no longer appears). Arrested after a Robertsdale standoff Nov. 30; WKRG reported a distribution charge would follow. In custody. Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255827",
@@ -3367,7 +3654,7 @@
       "charges": "Arson (business); reckless endangerment. Police say he set bags of chips on fire inside a Bay Minette gas station Nov. 30, per WKRG. In custody (roster read Dec. 3). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Bay Minette Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255798",
@@ -3376,7 +3663,7 @@
       "charges": "Domestic violence, second degree; criminal tampering. Released (roster read Dec. 3). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Orange Beach Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255778",
@@ -3385,7 +3672,7 @@
       "charges": "Domestic violence, second degree. Released (roster read Dec. 2). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Loxley Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255773",
@@ -3394,7 +3681,7 @@
       "charges": "Drug trafficking (2); possession of dangerous drugs (2); illegal possession of prescription drugs; drug paraphernalia; unlicensed electrical contracting and two bad-check charges added on the roster. In custody (roster read Dec. 3). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff (roster); Fairhope Police log",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255771",
@@ -3403,7 +3690,7 @@
       "charges": "Burglary (non-residence); theft (2); criminal mischief, second degree; criminal tampering. In custody (roster read Dec. 3). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255767",
@@ -3412,7 +3699,7 @@
       "charges": "Aggravated assault (other weapon); third-degree assault; attempting to elude police. Released (roster read Dec. 2). Worth a paid court look-up.",
       "next": "Not known",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Atmore Police",
@@ -3421,7 +3708,7 @@
       "charges": "Murder; certain person forbidden to possess a firearm. Atmore police say he shot his wife and left her body in woods in Baldwin County, near Perdido, per FOX10. Held in Escambia County jail without bond, per 1819 News.",
       "next": "Not set",
       "agency": "Atmore Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "U.S. District Court, Mobile",
@@ -3430,7 +3717,7 @@
       "charges": "Conspiracy to commit mail fraud — gold bars collected from a Fairhope couple (about $295,000 lost), per the U.S. Attorney's Office Nov. 24. Both in custody.",
       "next": "Sentencing (Patel); change-of-plea hearing (Sharma), dates not given",
       "agency": "FBI / U.S. Attorney, S.D. Alabama",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255741",
@@ -3439,7 +3726,7 @@
       "charges": "Auto theft. In custody (roster read Dec. 1). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255706",
@@ -3448,7 +3735,7 @@
       "charges": "Organized retail theft (2). In custody (roster read Nov. 30). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Foley Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255704",
@@ -3457,7 +3744,7 @@
       "charges": "Domestic violence by strangulation; criminal mischief, third degree. In custody (roster read Nov. 30). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Foley Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255718",
@@ -3466,7 +3753,7 @@
       "charges": "Aggravated assault on a police officer (strong-arm); escape, second degree. Booked again by sheriff’s deputies Dec. 8 on the same two charges (Bkg #255996); released Dec. 9 (roster read Dec. 10). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Robertsdale Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255702",
@@ -3475,7 +3762,7 @@
       "charges": "Rape (strong-arm). Released (roster read Nov. 30) Nov. 24, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255671",
@@ -3484,7 +3771,7 @@
       "charges": "Sexual abuse of a child under 12; sodomy, first degree; child abuse. Released Nov. 23, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255651",
@@ -3493,7 +3780,7 @@
       "charges": "Theft of property, first degree. Released Nov. 21, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255620",
@@ -3502,7 +3789,7 @@
       "charges": "Aggravated assault, family (other weapon). In custody (roster read Nov. 25). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255642",
@@ -3511,7 +3798,7 @@
       "charges": "Booked on torture or willful abuse of a child (non-family); complaint lists one felony count of child abuse, per FOX10 (Fairhope daycare, Sept. 22). Released Nov. 20, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255644",
@@ -3520,7 +3807,7 @@
       "charges": "Drug trafficking; theft of property, first degree. In custody (roster read Nov. 25). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255600",
@@ -3529,7 +3816,7 @@
       "charges": "Shooting into an occupied building. In custody (roster read Nov. 25). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255615",
@@ -3538,7 +3825,7 @@
       "charges": "Torture or willful abuse of a child (family). In custody (roster read Nov. 25). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255599",
@@ -3547,7 +3834,7 @@
       "charges": "Possession of child pornography. In custody (roster read Nov. 25). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255561",
@@ -3556,7 +3843,7 @@
       "charges": "Booked on first-degree kidnapping; complaint charges attempted first-degree kidnapping (Foley, Nov. 15). In custody (roster read Nov. 23). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff / Foley Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255586",
@@ -3565,7 +3852,7 @@
       "charges": "Sexual abuse of a child under 12; sodomy by force. In custody (roster read Nov. 24). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255584",
@@ -3574,7 +3861,7 @@
       "charges": "Sodomy, first degree; probation violation (added in custody). In custody (roster read Nov. 24). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff; roster now lists Pardons & Paroles",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255577",
@@ -3583,7 +3870,7 @@
       "charges": "Shooting into an occupied building. Released Nov. 18, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Loxley Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255547",
@@ -3592,7 +3879,7 @@
       "charges": "Unlawful distribution of a controlled substance. Released Nov. 17, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Daphne Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255528",
@@ -3601,7 +3888,7 @@
       "charges": "Domestic violence by strangulation; felony failure to appear. In custody (roster read Nov. 21). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255513",
@@ -3610,7 +3897,7 @@
       "charges": "Felon in possession of a firearm. Released Nov. 16, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Foley Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255466",
@@ -3619,7 +3906,7 @@
       "charges": "Organized retail theft. In custody (roster read Nov. 19). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255439",
@@ -3628,7 +3915,7 @@
       "charges": "Making a terrorist threat, first degree; menacing. In custody (roster read Nov. 16). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Foley Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255431",
@@ -3637,7 +3924,7 @@
       "charges": "Torture or willful abuse of a child. In custody (roster read Nov. 16). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Robertsdale Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255393",
@@ -3646,7 +3933,7 @@
       "charges": "Grand jury indictment reported by FOX10 Nov. 12: financial exploitation of the elderly (eight counts combined); first-degree theft (John McNider two counts, Angel McNider one); electronic stalking. Both released. Bond conditions modified to allow out-of-state work travel (John McNider Nov. 13, Angel McNider this week), FOX10 reported Nov. 19. FOX10 reported Nov. 24 that the couple also faces civil judgments in Baldwin County, Florida and New York.",
       "next": "Arraignment Jan. 20, per FOX10",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255420",
@@ -3655,7 +3942,7 @@
       "charges": "Financial exploitation of an elderly person, first degree. In custody (roster read Nov. 16; listed as Moorere-Crook). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255356",
@@ -3664,7 +3951,7 @@
       "charges": "Terrorist threat, first degree (state, per FOX10); transmitting a threatening communication in interstate commerce (federal indictment filed Nov. 18, per FOX10). Released on state bond Nov. 7; held on the federal charge in the Escambia County, Alabama, jail since Nov. 12, per FOX10.",
       "next": "Federal arraignment Dec. 2, per FOX10",
       "agency": "Baldwin County Sheriff; FBI / U.S. Attorney, S.D. Alabama",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255335",
@@ -3673,7 +3960,7 @@
       "charges": "Drug trafficking; drunk or addict in possession of a firearm; other drug charges. Bond set at $114,500 on Nov. 9 by District Judge Grant Blackburn, WKRG reported. Released Nov. 10, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255324",
@@ -3682,7 +3969,7 @@
       "charges": "Rape (strong-arm); sexual contact without consent or with a child 12 to 16. Released Nov. 9, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255277",
@@ -3691,7 +3978,7 @@
       "charges": "Street robbery with a gun. In custody (roster read Nov. 10). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255274",
@@ -3700,7 +3987,7 @@
       "charges": "Sexual abuse of a child under 12; sodomy by force. In custody (roster read Nov. 10). Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255284",
@@ -3709,7 +3996,7 @@
       "charges": "Aggravated assault on a family member with a gun; public lewdness. Released Nov. 9, per the roster.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255186",
@@ -3718,7 +4005,7 @@
       "charges": "Shooting into an occupied building. Released Nov. 3, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255226",
@@ -3727,7 +4014,7 @@
       "charges": "Aggravated assault on a police officer (strong-arm). Released, per the roster read Nov. 5. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255163",
@@ -3736,7 +4023,7 @@
       "charges": "Drug trafficking; possession of dangerous drugs; drug paraphernalia. Released Nov. 3, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255119",
@@ -3745,7 +4032,7 @@
       "charges": "Robbery (street, other weapon); possession of dangerous drugs. Released Nov. 1, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255055",
@@ -3754,7 +4041,7 @@
       "charges": "Drug trafficking; sale/distribution of dangerous drugs (2); drunk or addict in possession of a firearm; tampering with physical evidence. Released Oct. 29, per the roster. Worth a paid court look-up.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #255006",
@@ -3763,7 +4050,7 @@
       "charges": "Failure to register as a sex offender; drug paraphernalia. In custody.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #254824",
@@ -3772,7 +4059,7 @@
       "charges": "Four counts, possession of child sexual abuse material. In custody on $100,000 cash bond.",
       "next": "Not set",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #254887",
@@ -3781,7 +4068,7 @@
       "charges": "Sexual abuse of a child under 12. In custody.",
       "next": "Not set",
       "agency": "Foley Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Bkg #254874",
@@ -3790,7 +4077,7 @@
       "charges": "Bowling alley shooting, Oct. 3. McDonald released. Grayson's bond revoked Oct. 26 by a Mobile County judge; held until an April trial in a 2024 Mobile shooting case.",
       "next": "Not set",
       "agency": "Spanish Fort Police",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Unsolved",
@@ -3799,7 +4086,7 @@
       "charges": "Man shot Oct. 18; no suspect identified. Sheriff's office asking for tips.",
       "next": "—",
       "agency": "Baldwin County Sheriff",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "Circuit Court",
@@ -3808,7 +4095,7 @@
       "charges": "Convicted Aug. 20 of murder and attempted murder at an apartment complex in Daphne. Sentenced Nov. 10 to life without parole, WKRG and the District Attorney's office reported.",
       "next": "None reported",
       "agency": "Baldwin County District Attorney",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "U.S. District Court",
@@ -3817,7 +4104,7 @@
       "charges": "Interstate prostitution ring and a federal firearm charge.",
       "next": "Sentencing, January 2027",
       "agency": "U.S. Attorney",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     },
     {
       "case": "U.S. District Court, Mobile",
@@ -3826,7 +4113,7 @@
       "charges": "Conspiracy to tamper with a witness; methamphetamine distribution. No U.S. Attorney release on the Nov. 12 sentencing as of Nov. 13.",
       "next": "Sentencing Nov. 12 (drug case); January (witness tampering)",
       "agency": "U.S. Attorney, S.D. Alabama",
-      "last_docket": "2026-12-24"
+      "last_docket": "2026-12-25"
     }
   ],
   "sources": [
@@ -3834,31 +4121,31 @@
       "name": "BCSO jail roster",
       "url": "https://cc.southernsoftware.com/bookingsearch/index.php?AgencyID=BaldwinCoSOAL",
       "status": "read",
-      "note": "Read early Friday, Dec. 25, about 4:45 a.m., in Claude in Chrome. Last 24 Hour Admits: 0 records shown (“No admissions in the last 24 hours”), reported as printed. Last 7 Days Admits: 128. Admits by date range: Dec. 24–25, 9 records (none dated Dec. 25); Dec. 22–23, 41 records (38 shown — 25 non-immigration, 13 immigration). The date-range search returns at most 50 records, so ranges were read in two parts. Two new Dec. 24 bookings added; two records from earlier editions (Bkg #256339, #256356) no longer appear and were removed."
+      "note": "Re-read Friday evening, Dec. 25, about 5:30 p.m., in Claude in Chrome. Last 24 Hour Admits: 5 (all dated Dec. 25). Last 7 Days Admits: 133, paged in full (7 pages) and de-duplicated by booking number; 45 are immigration detainers, counted but not listed. Since the morning read: five Dec. 25 bookings added; Bkg #256360 now shows released; Bkg #256339 and #256356, missing from the public lists early Friday, are back and restored. Early Friday read showed Last 24 Hour Admits 0 and Last 7 Days 128."
     },
     {
       "name": "Daphne PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=DaphnePDAL",
       "status": "read",
-      "note": "Dec. 22–25 searched early Friday: 2 rows, none new (Dec. 24 alias writ already in the table)."
+      "note": "Dec. 23–25 re-searched Friday evening: 1 row (Dec. 24 alias writ, already in the table); nothing new."
     },
     {
       "name": "Fairhope PD arrest log",
       "url": "https://cc.southernsoftware.com/arrestsearch/index.php?AgencyID=FairhopePDAL",
       "status": "read",
-      "note": "Dec. 22–25 searched early Friday: 6 rows; two new Dec. 24 rows (DUI; promoting prison contraband) added to the city table."
+      "note": "Dec. 23–25 re-searched Friday evening: 6 rows, none new since the morning read; no Dec. 25 rows posted."
     },
     {
       "name": "BCSO Facebook",
       "url": "https://www.facebook.com/SheriffOfBaldwin",
       "status": "read",
-      "note": "Read early Friday: newest post the Dec. 24 Christmas greeting; no arrest release since the Dec. 21 posts."
+      "note": "Re-read Friday evening: newest post still the Christmas greeting; no arrest release since the Dec. 21 posts."
     },
     {
       "name": "Baldwin County DA Facebook",
       "url": "https://www.facebook.com/baldwincountydaoffice",
       "status": "read",
-      "note": "Read early Friday: newest post still the Dec. 16 Smith-Bracy sentence."
+      "note": "Re-read Friday evening: newest post still the Dec. 16 Smith-Bracy sentence."
     },
     {
       "name": "Daphne PD Facebook",
@@ -3870,25 +4157,25 @@
       "name": "U.S. Attorney, S.D. Alabama",
       "url": "https://www.justice.gov/usao-sdal/pr",
       "status": "read",
-      "note": "Index read early Friday: newest releases still dated Dec. 17 (Snyder sentence, already reported; Mobile and Theodore cases out of area)."
+      "note": "Index re-read Friday evening: newest releases still dated Dec. 17; nothing new."
     },
     {
       "name": "ALEA press releases",
       "url": "https://www.alea.gov/press-releases",
       "status": "read",
-      "note": "Read early Friday; newest release still the Dec. 21 holiday safety campaign — not a crime item."
+      "note": "Re-read Friday evening; newest release still the Dec. 21 holiday safety campaign — not a crime item."
     },
     {
       "name": "Alabama Attorney General",
       "url": "https://www.alabamaag.gov/news/",
-      "status": "stale",
-      "note": "Not re-read this run; Dec. 24 evening read showed newest release Dec. 21 (Birmingham, out of area)."
+      "status": "read",
+      "note": "Index re-read Friday evening: newest release Dec. 21 (Birmingham, out of area); nothing in Baldwin."
     },
     {
       "name": "FOX10 Baldwin County",
       "url": "https://www.fox10tv.com/news/baldwin-county/",
       "status": "read",
-      "note": "Index read early Friday: no Baldwin crime items dated Dec. 23–25 beyond those already reported (Dec. 22 Fountain Correctional item is Escambia County, out of area)."
+      "note": "Index re-read Friday evening: no Dec. 25 items; no Baldwin crime items beyond those already reported."
     },
     {
       "name": "WKRG Baldwin County",
